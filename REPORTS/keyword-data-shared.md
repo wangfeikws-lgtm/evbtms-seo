@@ -489,6 +489,8 @@ PTC 补充结论：留词新增 24 条（11 条 KD≤29＋13 条 KD 不可用有
 | btms sizing | 美国/英语 | 无数据 | — | — | — | — | — | 2026-11-02 | Muse | DAILY-1102 稿 |
 | how to size btms | 美国/英语 | 无数据 | — | — | — | — | — | 2026-11-02 | Muse | DAILY-1102 稿 |
 | battery thermal management system sizing | 美国/英语 | 无数据 | — | — | — | — | — | 2026-11-02 | Muse | DAILY-1102 稿；换节点复核过，同样无量 |
+| battery thermal management system for electric bus | 美国/英语 | 无数据 | — | — | — | — | — | 2026-12-02 | Muse | DAILY-1202 主词复核（关键词概览）；SERP“找不到该关键词的数据” |
+| electric bus thermal management | 美国/英语 | 无数据 | — | — | — | — | — | 2026-12-02（11-11 已记，复核一致） | Muse | DAILY-1202 主词复核（关键词概览）；2 相关变体均为 0 量 |
 
 ### 补记说明
 
@@ -512,3 +514,5 @@ PTC 补充结论：留词新增 24 条（11 条 KD≤29＋13 条 KD 不可用有
 11. **PTC 补充一线已挖完（2026-11-09 补）**：见 HVCH 节 PTC 补充；high voltage PTC heater 种子组 76 变体、总量 10,560，留词新增 24 条（11 条 KD≤29＋13 条 KD 不可用有量），累计 286→310 项；明日首选 high voltage ptc heater（50／月、KD 4%、商业意图）做选型指南，核心词 high voltage coolant heater（20／月）后天单开一篇。
 12. **三合一控制器一线已挖完（2026-11-10 补）**：见三合一全量一节；两轮 9 枚种子词，7 枚精确产品词（含 4 枚 ★ 词）美国库全部无数据，宽泛词 thermal management controller（60 变体／总量 140）与 EV thermal controller（4 变体／总量 20）留词 9 条、美国月量合计 160／月、全部 KD 不可用，问题区有量词 0 条；累计 310→319 项；留词多为控制柜／电机控制中心等泛工业语境，无主词候选，选题须先过 SERP 验证；下一线按队列走通用线。
 13. **通用线已挖完（2026-11-11 补）**：见通用全量一节；种子词 1 electric bus thermal management（词库 ★ 词）美国库无数据，2 变体全为 0 量；种子词 2 electric vehicle thermal management 全量 215 变体／总量 6,550，浏览器回报 76 条分组词经全表去重后精确新增 38 条、去噪后留词 33 条（KD≤29 组 18 条＋KD 30–49 组 5 条＋KD 不可用组 10 条）、美国月量合计 1,580／月；问题区有量词 10 条（8 条新增，均已在留词表内）；累计 319→**352 项**；新增集中在座舱制热／空调问句簇（air conditioning in electric cars 140、how does a heater work in an electric car 110），无商业意图主词候选；四线全挖完，挖词小结见运行记录 hidden_files/keyword-mining-2026-11-11-generic.md。
+14. **DAILY-1202 主词复核未完成（2026-12-02）**：当日复核三词（ev battery thermal management system、battery thermal management system for electric bus、electric bus thermal management）因 3ue 共享节点故障未查到——节点 16 设备数超限、节点 17 Cloudflare 525、节点 18 不可用；订阅本身有效（启用 2026-08-14、到期 2027-08-14、剩余 256 天、API 当日配额 7%）。主词沿用 2026-11-09 记录值（美国 70/月、KD 24%），未当作当日复核值；计划 10:40 左右重试，复核回来再补记。
+15. **DAILY-1202 主词复核完成（2026-12-02 10:40 重试，关键词概览视图，美国库）**：① ev battery thermal management system 美国 70/月、KD 24%、意图信息类，全球 70、CPC $0.24——**与 2026-11-09 记录值完全一致，无变化**，11-09 行不改（意图栏 11-09 记“不可用”系魔法工具未提供，本次概览视图补为信息类，只记视图差异）；② battery thermal management system for electric bus 美国库无数据（量/KD/意图均不可用，SERP“找不到该关键词的数据”），新记为已查行；③ electric bus thermal management 同样无数据（2 个相关变体均为 0 量），与 2026-11-11 通用线记录一致。重试未用 16/17/18 号节点（浏览器已登录、未显示节点编号）；词 3 首次加载报错、等 60 秒限流后恢复，未换节点。DAILY-1202 主词 70/月、KD 24% 现为当日复核值，不再是沿用旧值。
