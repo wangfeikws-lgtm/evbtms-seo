@@ -522,3 +522,13 @@ PTC 补充结论：留词新增 24 条（11 条 KD≤29＋13 条 KD 不可用有
 14. **DAILY-1202 主词复核未完成（2026-12-02）**：当日复核三词（ev battery thermal management system、battery thermal management system for electric bus、electric bus thermal management）因 3ue 共享节点故障未查到——节点 16 设备数超限、节点 17 Cloudflare 525、节点 18 不可用；订阅本身有效（启用 2026-08-14、到期 2027-08-14、剩余 256 天、API 当日配额 7%）。主词沿用 2026-11-09 记录值（美国 70/月、KD 24%），未当作当日复核值；计划 10:40 左右重试，复核回来再补记。
 15. **DAILY-1202 主词复核完成（2026-12-02 10:40 重试，关键词概览视图，美国库）**：① ev battery thermal management system 美国 70/月、KD 24%、意图信息类，全球 70、CPC $0.24——**与 2026-11-09 记录值完全一致，无变化**，11-09 行不改（意图栏 11-09 记“不可用”系魔法工具未提供，本次概览视图补为信息类，只记视图差异）；② battery thermal management system for electric bus 美国库无数据（量/KD/意图均不可用，SERP“找不到该关键词的数据”），新记为已查行；③ electric bus thermal management 同样无数据（2 个相关变体均为 0 量），与 2026-11-11 通用线记录一致。重试未用 16/17/18 号节点（浏览器已登录、未显示节点编号）；词 3 首次加载报错、等 60 秒限流后恢复，未换节点。DAILY-1202 主词 70/月、KD 24% 现为当日复核值，不再是沿用旧值。
 16. **2026-12-03 查词小结**：当日查 5 词——3 个 PTC 寿命新词全部美国库无数据（只得 KD 与信息意图），PTC-1202 主词仍无法锁定、今日不发布；high voltage ptc heater 复核与 11-30 一致；brake chopper 复核美国 110/月未变、KD 10%→8%，T8-12 主词锁定。Cap 验证今日未出现（昨日两节点全拦），节点 5 可用；累计查出量级词仍为 352 项（今日 0 新增有量词）。
+
+## 2026-12-04｜Codex 早间复核（Semrush 美国库）
+
+| 关键词 | 美国月量 | KD | 查询日期 | 查询人 | 结论 |
+|---|---:|---:|---|---|---|
+| mining truck thermal management | 10 | 0% | 2026-12-04 | Codex | DAILY-1204 候选。矿卡应用页已有展示，文章着重写工况核查。 |
+| mining truck braking resistor | 无数据 | 无数据 | 2026-12-04 | Codex | T8-13 大纲用语，主词待核。 |
+| dual flow PTC coolant heater | 无数据 | 无数据 | 2026-12-04 | Codex | D 系列详情页承接，新文章候选待核。 |
+
+[查询与交接记录](EVLINK-2026-12-04-morning-delivery.md)
