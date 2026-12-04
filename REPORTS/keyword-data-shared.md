@@ -561,3 +561,7 @@ Semrush 美国库逐词读取，记录人 Codex。该表的“无数据”代表
 ## 2026-12-04 制动电阻大词承接复核
 
 Semrush 美国库逐词核查，记录人 Codex。dynamic braking resistor 为 210 次/月，KD 9。搜索样本含工业变频器应用，保留为相关术语，矿卡采购长尾单独跟踪。liquid cooled braking resistor 未返回数据。 [核验记录](EVLINK-2026-12-04-site-follow-up.md)
+
+## 2026-12-04 矿卡相关词补核
+
+Codex 逐词复核 Semrush 美国库。haul truck braking resistor、mining truck brake resistor、mining truck retarder 均未返回数据。保留 T8-13 大纲，主词仍待适配证据。

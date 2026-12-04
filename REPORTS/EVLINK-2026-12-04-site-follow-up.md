@@ -75,3 +75,30 @@ GSC 与 GA4 共用截止日 12 月 1 日。近 7 天为 15 次自然点击、1,0
 - 12 月 4 日，Codex 将上节英文寿命 FAQ 加入既有 PTC 选型指南的 Frequently Asked Questions。公开 URL 返回 200，问答已在页内显示，标题仍为 `High Voltage PTC Heater Selection Guide for EVs | EVLINK`。现有文章 ID、正文其余内容、首次发布时间、链接和特色图均已回读核对。PTC-1202 以现有内容更新交付。 [查看 FAQ](https://evbtms.com/high-voltage-ptc-heater-selection-guide/#frequently-asked-questions)
 - Semrush 美国库补查 `dynamic braking resistor`，月搜索量 210、KD 9。`liquid cooled braking resistor` 未返回数据。公开搜索样本中有工业 AC 驱动器的制动电阻说明，210 属于大词的搜索量。T8-13 的矿卡采购主词仍待证据，保留大纲。 [工业驱动器厂商资料](https://moen.nidec.com/drives/-/media/Project/Nidec/ControlTechniques/documents/en-us/bro_unim_access.ashx?la=en-us#page=22)
 - T8-12 的公开 WordPress 记录仍为无特色图，现有素材目录无新角度实拍。矿卡稿已按最新发布记录核对为媒体 10884，确认为 WebP，与缺图的 T8-12 分开统计。 [矿卡稿当前图片](https://evbtms.com/wp-content/uploads/2026/12/electric-mining-truck-thermal-management-haul-cycle-1.webp)
+
+## 全站旧电压表述复查
+
+公开读取文章站点地图与页面站点地图，共 151 个 URL，全部返回 200。继前一轮六页修订后，另发现 12 个公开页面有 30 处旧 1100 V 表述。本轮在下列页面逐处修订，以 11 月 24 日原表的 Q 系列额定选项 600 V／800 V DC 为准。涉及车型选型时，改为核对实际最低与最高电压。定制 1100 V 型号仍待工程签认。
+
+| 网页 | 修改处数 | 普通公开链接复验 |
+|---|---:|---|
+| [定制高压 PTC](https://evbtms.com/custom-high-voltage-ptc-heater/) | 4 | 200，旧表述 0 处 |
+| [电车热泵与 PTC 对比](https://evbtms.com/electric-vehicle-heat-pump-vs-ptc-heater/) | 1 | 200，旧表述 0 处 |
+| [电巴冷却液加热器](https://evbtms.com/high-voltage-coolant-heater-electric-bus/) | 3 | 200，旧表述 0 处 |
+| [EV 座舱热管理](https://evbtms.com/cabin-thermal-management-evs/) | 2 | 200，旧表述 0 处 |
+| [HVCH 尺寸与功率选型](https://evbtms.com/high-voltage-coolant-heater-sizing-evs/) | 4 | 200，旧表述 0 处 |
+| [HVCH 选型询价](https://evbtms.com/high-voltage-coolant-heater-selection-quote/) | 1 | 200，旧表述 0 处 |
+| [EV 平台 PTC 集成](https://evbtms.com/high-voltage-ptc-heater-for-ev-platforms/) | 4 | 200，旧表述 0 处 |
+| [HVCH 制造商比较](https://evbtms.com/high-voltage-coolant-heater-manufacturers/) | 2 | 200，旧表述 0 处 |
+| [汽车 PTC 加热器](https://evbtms.com/ptc-heater-automotive/) | 2 | 200，旧表述 0 处 |
+| [EV PTC 市场](https://evbtms.com/ptc-heater-for-ev-market/) | 1 | 200，旧表述 0 处 |
+| [PTC 加热器制造商](https://evbtms.com/ptc-heater-manufacturer/) | 3 | 200，旧表述 0 处 |
+| [PTC 加热器原理](https://evbtms.com/what-is-a-ptc-heater/) | 3 | 200，旧表述 0 处 |
+
+WordPress 回读确认这 12 个页面保留原标题、URL、特色图和首次发布日期。制造商比较文章的 Elementor 渲染缓存已重新生成并单页回读。
+
+## 制动电阻素材和关键词补充
+
+- 复查 EVLINK 原制动电阻产品目录全部 9 页。目录第 2 页展示同一圆柱设计的斜视和侧视渲染图，目录示意图不能作为新角度实拍的证据。T8-12 已上线，特色图继续等待新实物图。
+- Semrush 美国库另查 `haul truck braking resistor`、`mining truck brake resistor`、`mining truck retarder`，三词均未返回数据。T8-13 保留已交大纲，等待矿卡制动电阻购买意图的主词与独立图源。
+- 当前连接仍未列出独立 SEO 看板。联合数据的仓库记录可用，原看板同步待取得页面链接或权限。
