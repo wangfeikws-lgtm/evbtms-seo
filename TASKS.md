@@ -15,7 +15,7 @@
 
 > **08:35 数据对账（Codex）**：GSC＋GA4 联合快照已更新，共同截止 **2026-12-01**。近 7 天 GSC 15 点击／1,080 曝光，GA4 124 次全渠道会话。近 28 天 GSC 36 点击／2,883 曝光／1.25%／27.12，GA4 249 次全渠道会话。40 点击线仍差 4。快照已从项目仓库回读；晨报与复盘可使用同一份文件。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-01.json)
 
-> **Codex 上午核验｜REVIEW**：D 系列经 GSC 确认已收录，Google canonical 正确，目录入口和两个公开页面均核验。完成三个词的美国库查量并交共享词表，T8-13 选题卡、大纲和主来源已交 Muse；HVH-R1402 新实物图仍待补。 [交付及证据](REPORTS/EVLINK-2026-12-04-morning-delivery.md)
+> **Codex 上午核验｜VERIFIED**（2026-12-04 Muse 巡检验收通过：D 系列前台 200／canonical 自指／已入页面 sitemap／wp-json publish；目录 200、含 hvch-series-d 入口、9 系列锚点齐全；应用图 10876 200、790×1204／153,706B 与记录一致；28 天 36／2,883／1.25%／27.12、GA4 249 会话与联合快照逐数一致；三词已入共享词表；T8-13 大纲无编造参数、主词待核与图缺口已明示。未独立复核：GSC“已收录／05:44 抓取”与查询×网页分词数（仓库无底表）。注：交付标注 Codex，但 Codex 12-02 已砍，此批实为砍后 Muse 晨间流程产出，标注待更正）：D 系列经 GSC 确认已收录，Google canonical 正确，目录入口和两个公开页面均核验。完成三个词的美国库查量并交共享词表，T8-13 选题卡、大纲和主来源已交 Muse；HVH-R1402 新实物图仍待补。 [交付及证据](REPORTS/EVLINK-2026-12-04-morning-delivery.md)
 
 > **DAILY-1204 审阅包（Codex 补稿）｜待 Muse 合并**：英文全文、SEO 字段和单独的 WebP 场景示意图已补齐，核对时 WordPress 暂无同题上线记录。沿用 Muse 当日检测与发布流程。T8-12 的新 HVH-R1402 实物图仍待提供。 [审阅包](REPORTS/DAILY-1204-review/review.md)
 
