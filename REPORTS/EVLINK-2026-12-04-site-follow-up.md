@@ -18,3 +18,13 @@
 - [三合一控制器](https://evbtms.com/products/three-in-one-controller/) HTTP 200。点击首屏 “Discuss Your Controller Project” 打开弹窗 5418。表单 6 个字段，滚动后 “Submit Form” 可达、启用且点击位置未被盖住。打开前后页面宽度均为 390px。这条结果补齐 12 月 1 日镜像测试留下的手机弹窗待验项。
 - [HVCH 主产品页](https://evbtms.com/products/high-voltage-coolant-heater/) HTTP 200。点击 “Discuss your project” 跳转到 [联系页](https://evbtms.com/contact/)。表单 6 个字段，滚动后提交按钮可达且启用。两页文档宽度均为 390px。
 - 未填写或提交测试询盘。验收范围为两个公开询盘入口到提交控件。截图和测试明细保存在 EVLINK 本地工作区 `reports/EVLINK-2026-12-04-mobile-enquiry/`。
+
+## PTC 选型指南搜索标题
+
+- 页面 [High Voltage PTC Heater Selection Guide for EVs](https://evbtms.com/high-voltage-ptc-heater-selection-guide/)，WordPress 文章 10465。
+- GSC 截至 2026-12-01。近 28 天 278 次曝光、3 次点击、CTR 1.08%、平均排名 9.33。近 7 天 95 次曝光、2 次点击、CTR 2.11%、平均排名 7.38。 [GSC 基线](../hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-01.json)
+- 改前 `High Voltage PTC Heater Selection Guide for EVs | 6–35 kW, 400–1100V`。
+- 改后 `High Voltage PTC Heater Selection Guide for EVs | EVLINK`。选型主词保留，搜索标题去掉待确认适用范围的数值。
+- 修改字段为 Rank Math SEO Title。回读验证 H1、摘要、正文、canonical、robots、特色图、文章链接和首次发布时间一致。LiteSpeed 按单一文章 URL 清理缓存后，普通公开 URL 返回 HTTP 200，HTML 标题为新值。
+- 正文仍有三处 1100 V 表述，已纳入 [HVCH 参数复核](2026-12-01-hvch-spec-closeout.md) 的待确认范围。后续以 Google 实际展示标题、同页查询明细和等长窗口点击率验收。
+- 独立 SEO 看板在当前连接中未列出。已核截止日与数据保留在仓库联合快照。
