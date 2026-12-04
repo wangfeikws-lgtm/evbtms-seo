@@ -1,0 +1,389 @@
+{
+  "cutoff": "2026-12-01",
+  "period_comparison": [
+    {
+      "days": 7,
+      "current_start": "2026-11-25",
+      "current_end": "2026-12-01",
+      "prior_start": "2026-11-18",
+      "prior_end": "2026-11-24",
+      "current_gsc": {
+        "clicks": 15,
+        "impressions": 1080,
+        "ctr": 0.013888888888888888,
+        "position": 25.011111111111113
+      },
+      "prior_gsc": {
+        "clicks": 8,
+        "impressions": 949,
+        "ctr": 0.008429926238145416,
+        "position": 30.89041095890411
+      },
+      "current_ga4": {
+        "metricValues": [
+          {
+            "value": "124"
+          },
+          {
+            "value": "87"
+          },
+          {
+            "value": "50"
+          }
+        ]
+      },
+      "prior_ga4": {
+        "metricValues": [
+          {
+            "value": "53"
+          },
+          {
+            "value": "16"
+          },
+          {
+            "value": "21"
+          }
+        ]
+      },
+      "selected_pages": [
+        {
+          "url": "https://evbtms.com/products/braking-resistor/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/products/braking-resistor/"
+            ],
+            "clicks": 2,
+            "impressions": 19,
+            "ctr": 0.10526315789473684,
+            "position": 31.42105263157895
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/products/braking-resistor/"
+            ],
+            "clicks": 1,
+            "impressions": 16,
+            "ctr": 0.0625,
+            "position": 30
+          }
+        },
+        {
+          "url": "https://evbtms.com/how-braking-resistors-work-electric-vehicles/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+            ],
+            "clicks": 3,
+            "impressions": 66,
+            "ctr": 0.045454545454545456,
+            "position": 26.696969696969695
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+            ],
+            "clicks": 2,
+            "impressions": 70,
+            "ctr": 0.02857142857142857,
+            "position": 26.857142857142858
+          }
+        },
+        {
+          "url": "https://evbtms.com/high-voltage-ptc-heater-selection-guide/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/high-voltage-ptc-heater-selection-guide/"
+            ],
+            "clicks": 2,
+            "impressions": 95,
+            "ctr": 0.021052631578947368,
+            "position": 7.378947368421053
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/high-voltage-ptc-heater-selection-guide/"
+            ],
+            "clicks": 0,
+            "impressions": 138,
+            "ctr": 0,
+            "position": 10.96376811594203
+          }
+        },
+        {
+          "url": "https://evbtms.com/electric-mining-truck/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/electric-mining-truck/"
+            ],
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 22
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/electric-mining-truck/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 11
+          }
+        },
+        {
+          "url": "https://evbtms.com/products/three-in-one-controller/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/products/three-in-one-controller/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 21.285714285714285
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/products/three-in-one-controller/"
+            ],
+            "clicks": 1,
+            "impressions": 12,
+            "ctr": 0.08333333333333333,
+            "position": 12.583333333333334
+          }
+        }
+      ]
+    },
+    {
+      "days": 28,
+      "current_start": "2026-11-04",
+      "current_end": "2026-12-01",
+      "prior_start": "2026-10-07",
+      "prior_end": "2026-11-03",
+      "current_gsc": {
+        "clicks": 36,
+        "impressions": 2883,
+        "ctr": 0.012486992715920915,
+        "position": 27.122788761706556
+      },
+      "prior_gsc": {
+        "clicks": 22,
+        "impressions": 1722,
+        "ctr": 0.012775842044134728,
+        "position": 31.889082462253192
+      },
+      "current_ga4": {
+        "metricValues": [
+          {
+            "value": "249"
+          },
+          {
+            "value": "111"
+          },
+          {
+            "value": "101"
+          }
+        ]
+      },
+      "prior_ga4": {
+        "metricValues": [
+          {
+            "value": "43"
+          },
+          {
+            "value": "24"
+          },
+          {
+            "value": "20"
+          }
+        ]
+      },
+      "selected_pages": [
+        {
+          "url": "https://evbtms.com/products/braking-resistor/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/products/braking-resistor/"
+            ],
+            "clicks": 6,
+            "impressions": 97,
+            "ctr": 0.061855670103092786,
+            "position": 24.61855670103093
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/products/braking-resistor/"
+            ],
+            "clicks": 0,
+            "impressions": 21,
+            "ctr": 0,
+            "position": 16.333333333333336
+          }
+        },
+        {
+          "url": "https://evbtms.com/how-braking-resistors-work-electric-vehicles/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+            ],
+            "clicks": 6,
+            "impressions": 259,
+            "ctr": 0.023166023166023165,
+            "position": 33.96138996138996
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+            ],
+            "clicks": 1,
+            "impressions": 90,
+            "ctr": 0.011111111111111112,
+            "position": 35.7
+          }
+        },
+        {
+          "url": "https://evbtms.com/high-voltage-ptc-heater-selection-guide/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/high-voltage-ptc-heater-selection-guide/"
+            ],
+            "clicks": 3,
+            "impressions": 278,
+            "ctr": 0.01079136690647482,
+            "position": 9.327338129496402
+          },
+          "previous": null
+        },
+        {
+          "url": "https://evbtms.com/electric-mining-truck/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/electric-mining-truck/"
+            ],
+            "clicks": 0,
+            "impressions": 21,
+            "ctr": 0,
+            "position": 16.952380952380953
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/electric-mining-truck/"
+            ],
+            "clicks": 1,
+            "impressions": 34,
+            "ctr": 0.029411764705882353,
+            "position": 21.08823529411765
+          }
+        },
+        {
+          "url": "https://evbtms.com/products/three-in-one-controller/",
+          "current": {
+            "keys": [
+              "https://evbtms.com/products/three-in-one-controller/"
+            ],
+            "clicks": 1,
+            "impressions": 26,
+            "ctr": 0.038461538461538464,
+            "position": 18.192307692307693
+          },
+          "previous": {
+            "keys": [
+              "https://evbtms.com/products/three-in-one-controller/"
+            ],
+            "clicks": 1,
+            "impressions": 19,
+            "ctr": 0.05263157894736842,
+            "position": 24.736842105263158
+          }
+        }
+      ]
+    }
+  ],
+  "ga4_channel_and_daily_checks": {
+    "daily": [
+      {
+        "window": "previous_28d",
+        "days_with_sessions": 12,
+        "first": "20261008",
+        "sum": 43.0
+      },
+      {
+        "window": "current_28d",
+        "days_with_sessions": 23,
+        "first": "20261104",
+        "sum": 249.0
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Direct",
+        "window": "current_28d",
+        "sessions": 130
+      },
+      {
+        "channel": "Organic Search",
+        "window": "current_28d",
+        "sessions": 58
+      },
+      {
+        "channel": "Referral",
+        "window": "current_28d",
+        "sessions": 29
+      },
+      {
+        "channel": "Direct",
+        "window": "previous_28d",
+        "sessions": 24
+      },
+      {
+        "channel": "Organic Social",
+        "window": "current_28d",
+        "sessions": 21
+      },
+      {
+        "channel": "AI Assistant",
+        "window": "current_28d",
+        "sessions": 10
+      },
+      {
+        "channel": "Organic Social",
+        "window": "previous_28d",
+        "sessions": 7
+      },
+      {
+        "channel": "Organic Search",
+        "window": "previous_28d",
+        "sessions": 6
+      },
+      {
+        "channel": "Referral",
+        "window": "previous_28d",
+        "sessions": 4
+      },
+      {
+        "channel": "Paid Search",
+        "window": "previous_28d",
+        "sessions": 2
+      },
+      {
+        "channel": "Unassigned",
+        "window": "current_28d",
+        "sessions": 1
+      },
+      {
+        "channel": "AI Assistant",
+        "window": "previous_28d",
+        "sessions": 0
+      },
+      {
+        "channel": "Paid Search",
+        "window": "current_28d",
+        "sessions": 0
+      },
+      {
+        "channel": "Unassigned",
+        "window": "previous_28d",
+        "sessions": 0
+      }
+    ]
+  }
+}
