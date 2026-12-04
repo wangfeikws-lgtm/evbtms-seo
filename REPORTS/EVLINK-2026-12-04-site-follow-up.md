@@ -69,3 +69,9 @@ Ask for the life-test record for the exact part number. Look for heating hours, 
 ## 独立 SEO 看板同步记录
 
 GSC 与 GA4 共用截止日 12 月 1 日。近 7 天为 15 次自然点击、1,080 次曝光、CTR 1.39%、平均排名 25.01、GA4 全渠道会话 124。近 28 天为 36 次自然点击、2,883 次曝光、CTR 1.25%、平均排名 27.12、GA4 全渠道会话 249。数据已在联合快照及任务台账可读。当前可访问的 Pages/Spaces 仍无独立看板入口，等待原看板链接或页面权限。 [联合快照](../hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-01.json)
+
+## PTC 寿命 FAQ 上线与制动电阻复核
+
+- 12 月 4 日，Codex 将上节英文寿命 FAQ 加入既有 PTC 选型指南的 Frequently Asked Questions。公开 URL 返回 200，问答已在页内显示，标题仍为 `High Voltage PTC Heater Selection Guide for EVs | EVLINK`。现有文章 ID、正文其余内容、首次发布时间、链接和特色图均已回读核对。PTC-1202 以现有内容更新交付。 [查看 FAQ](https://evbtms.com/high-voltage-ptc-heater-selection-guide/#frequently-asked-questions)
+- Semrush 美国库补查 `dynamic braking resistor`，月搜索量 210、KD 9。`liquid cooled braking resistor` 未返回数据。公开搜索样本中有工业 AC 驱动器的制动电阻说明，210 属于大词的搜索量。T8-13 的矿卡采购主词仍待证据，保留大纲。 [工业驱动器厂商资料](https://moen.nidec.com/drives/-/media/Project/Nidec/ControlTechniques/documents/en-us/bro_unim_access.ashx?la=en-us#page=22)
+- T8-12 的公开 WordPress 记录仍为无特色图，现有素材目录无新角度实拍。矿卡稿已按最新发布记录核对为媒体 10884，确认为 WebP，与缺图的 T8-12 分开统计。 [矿卡稿当前图片](https://evbtms.com/wp-content/uploads/2026/12/electric-mining-truck-thermal-management-haul-cycle-1.webp)
