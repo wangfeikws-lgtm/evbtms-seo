@@ -17,6 +17,8 @@
 
 > **Codex 上午核验｜REVIEW**：D 系列经 GSC 确认已收录，Google canonical 正确，目录入口和两个公开页面均核验。完成三个词的美国库查量并交共享词表，T8-13 选题卡、大纲和主来源已交 Muse；HVH-R1402 新实物图仍待补。 [交付及证据](REPORTS/EVLINK-2026-12-04-morning-delivery.md)
 
+> **DAILY-1204 审阅包（Codex 补稿）｜待 Muse 合并**：英文全文、SEO 字段和单独的 WebP 场景示意图已补齐，核对时 WordPress 暂无同题上线记录。沿用 Muse 当日检测与发布流程。T8-12 的新 HVH-R1402 实物图仍待提供。 [审阅包](REPORTS/DAILY-1204-review/review.md)
+
 > **老站移交（Peter 2026-11-06 定）：老站 evptc.com 自 11-06 起由新招人员专管，Peter 本人不再负责老站；Muse 与 Codex 后面不再管老站的打理——T12 文章、老站页面优化、evptc 的 GSC/索引跟进一律停。T12-3 不再派给 Codex。**
 >
 > 昨日对账：周四 12-03：**DAILY-1203 已发布**（09:09，post 10843，《How Does a Battery Thermal Management System Work on an Electric Bus?》，主词 battery thermal management 美国 590/月、KD 19%，ZeroGPT 两半 100% 路线 A 特批直发，特色图媒体 3618，内链 8 条，前台核验通过）；**T8-12 已发布**（09:20，post 10844，《Integrated vs. Split Chopper-Brake Architectures》，1,959 词，主聊定时任务写发，路线 A 特批；**无特色图**，媒体库仅 1 张 HVH-R1402 实物图 9971 已用两次，需 Peter 再给 1 张）；**PTC-1202 未发布**（三个寿命主词候选美国库全部无数据，按"无量词不开题"停发，**等 Peter 定新主词**；初稿 1,721 词已入仓）；**每天查词已做**（当日 5 词，SEMrush 节点 5 全程无 Cap）；**独立站优化已做**（post 10771 分类 Blog→Guide 已更正＋管线表补行已推仓 HEAD 9b1d2ebf，发布者关闭为无法确认；首页页脚 evptc 链隐藏规则复核仍在；Plan B 复盘准备已做）；**验收已做**（11:25 进度同步）。**12-03 晚间新增**：D 系列双流道 PTC 加热器产品页 post 10869 已发布（Peter 确认，https://evbtms.com/d-series-dual-flow-ptc-coolant-heater/ ），All models 目录已更新为 9 系列 23 配置，应用场景图已加，Google 索引状态待核（今日优化段核查）。GSC 12-03 读数：28 天 36 点击／2,750 曝光／1.31%／27.8（六日连创新高）；GA4 快照停在 11-24（9 天未更新）；社媒 #54 已发、#55 已批今日 09:00 发（FB 已排期、IG 现发，社媒旁聊）。
