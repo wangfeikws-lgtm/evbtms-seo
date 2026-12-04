@@ -36,7 +36,7 @@
 >
 > **候补**：C-1 BTMS 主型号页曝光复核（用最新日检数据复核是否站稳，不动主型号页）；C-2 D 系列文章选题（D 系列产品页已上线 post 10869，文章选题待查词后定）。
 >
-> **需 Peter 定**：① Plan B 决策（28 天点击 36＜40 线，是否启动 Google Ads；老账号已撤销需新建）；② PTC-1202 新主词；③ T8-12 特色图再给 1 张 HVH-R1402 实物图；④ LinkedIn 写稿＋发布归属（转 Muse 还是先停）；⑤ GA4 快照新来源；⑥ 社媒周末修法二选一；⑦ GTP 登录卡；⑧ Ecer 密码重置、TendersGo 登录卡；⑨ FirmsDirectory 认领；⑩ Chrome 插件装完通知；⑪ HVCH 知识库、Enterprise League 5 张图；⑫ PTC-1110 关闭还是再补；⑬ Trustpilot 登录卡、易为普思 200 条表参数、易为普思真实资料、800V 视频 5 型号、Ahrefs 原版清单。
+> **需 Peter 定**：① Plan B 已决（Peter 12-04 确认三合一控制器 Google Ads 暂不投放，后续启投另行确认）；② PTC-1202 新主词；③ T8-12 特色图再给 1 张 HVH-R1402 实物图；④ LinkedIn 写稿＋发布归属（转 Muse 还是先停）；⑤ GA4 快照新来源；⑥ 社媒周末修法二选一；⑦ GTP 登录卡；⑧ Ecer 密码重置、TendersGo 登录卡；⑨ FirmsDirectory 认领；⑩ Chrome 插件装完通知；⑪ HVCH 知识库、Enterprise League 5 张图；⑫ PTC-1110 关闭还是再补；⑬ Trustpilot 登录卡、易为普思 200 条表参数、易为普思真实资料、800V 视频 5 型号、Ahrefs 原版清单。
 >
 > **已过期／不再重派**：Codex 专属五项随砍停办（PTC-1110 发布者确认、LinkedIn 三数、GSC API 收尾、实收询盘基线、18:02 控制器路线测试确认）；DAILY-1203（已发布，post 10843）、T8-12（已发布，post 10844）、DAILY-1202（已发布，post 10774）、PTC-1201（已发布，post 10751）均已发布不重派；PTC-1202 不硬发、等 Peter 定新主词；post 10771 已补行关闭（发布者无法确认）；HVCH 参数收尾、KW-249 93 词、询盘路径验收 Muse 12-01 已代做入仓，不重派；Product schema 10644 已恢复关闭；DAILY-1130／DAILY-1127／DAILY-1126／DAILY-1123 等档期已过不补写；T12-3 已移交新人不再派。
 
