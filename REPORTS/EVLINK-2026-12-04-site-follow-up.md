@@ -47,3 +47,25 @@
 [新 D 系列详情页](https://evbtms.com/d-series-dual-flow-ptc-coolant-heater/) 公开回读 200、canonical 正常。Semrush 美国库对新增选题词 `dual zone coolant heater`、`dual circuit coolant heater` 均未返回数据。共享词表原有 `dual flow PTC coolant heater` 也无量值。候补 C-2 结论为暂缓新文章，现有产品详情承接双流道选型。矿卡大类词 `electric mining truck` 已有 110/月的美国库记录，继续以矿卡应用页承接整车方案；此大类数据不作为 T8-13 制动电阻长尾的搜索量依据。 [共享词表](keyword-data-shared.md)
 
 待办保留 T8-12 新实物图、T8-13 主词及配图、PTC-1202 改题方向和独立 SEO 看板同步。今日 GSC 及 GA4 联合数据已入仓，独立看板待取得对应页面。
+
+## Q 系列电压原表核对与更正
+
+用户指定的 11 月 24 日双语原始参数表中，`Q系列!C2` 是 600 V 或 800 V DC 额定（可定制），`Q系列!C3` 是额定电压 ±25%，`Q系列!C4` 是 15–35 kW。按原表计算，600 V 额定对应 450–750 V，800 V 额定对应 600–1,000 V。原表没有列出 1,100 V 对应的获批定制型号。计算值用于解释系列口径，具体型号的工作范围以配置确认。
+
+- HVCH 总页原有 11 个位置，包括 8 张 Q 卡片、比较表、正文和 FAQ，改用系列额定选项与配置确认说明。选型指南原有 3 处改用相同口径。普通公开页面已经回读新内容。
+- Q1 至 Q4 型号页只将原先套用的通用 400–1100 V 改为按具体配置确认，避免从系列表反推单个型号。Q1 和 Q2 的搜索摘要、WPCode 10644 中 Q1 至 Q4 的 Product 描述均已同步。公开回读六页均返回 200，HTML 中没有旧 1100 V 表述，Q1 至 Q4 的原 Product 节点均在位。改前页面数据已在本地留存。
+- 确认 1,100 V 定制方案仍需要工程提供具体型号和获批电压窗口。A、H 和 F35 的差异仍按原工程清单处理。 [HVCH 产品页](https://evbtms.com/products/high-voltage-coolant-heater/) · [PTC 选型指南](https://evbtms.com/high-voltage-ptc-heater-selection-guide/)
+
+## 制动电阻与 PTC 文章余项
+
+- **T8-12** 已发布。复核产品资料目录里的 4 个图片文件，只有同角度产品图及 CAD 图，未核实到新的实物角度。继续待新实物素材。 [已发布文章](https://evbtms.com/integrated-vs-split-chopper-brake-architectures/)
+- **T8-13**。本轮补查 `braking resistors for mining trucks`、`mining truck dynamic braking resistor`，Semrush 美国库均无数据，三条备选核完。大纲已改掉把电阻视作所有整车唯一制动能量路径的说法。正文与独立特色图留待主词及素材具备后推进。 [大纲](T8-13-braking-resistors-electric-mining-trucks-brief.md)
+- **PTC-1202**。新方向为将原寿命问答改成现有选型指南的采购核验 FAQ。美国库 `ptc heater troubleshooting`、`ptc heater testing`、`coolant heater not working` 未返回数据，`ptc heater failure` 返回 0。保留原稿，独立文章暂缓。下面英文段由 Codex 整理，待审阅。
+
+**What should I ask a supplier about heater service life?**
+
+Ask for the life-test record for the exact part number. Look for heating hours, power-on cycles, coolant conditions, the voltage window and what the supplier counted as a failure. Compare the test cycle with your vehicle's cold starts and normal shifts. Ask separately which limits the warranty covers.
+
+## 独立 SEO 看板同步记录
+
+GSC 与 GA4 共用截止日 12 月 1 日。近 7 天为 15 次自然点击、1,080 次曝光、CTR 1.39%、平均排名 25.01、GA4 全渠道会话 124。近 28 天为 36 次自然点击、2,883 次曝光、CTR 1.25%、平均排名 27.12、GA4 全渠道会话 249。数据已在联合快照及任务台账可读。当前可访问的 Pages/Spaces 仍无独立看板入口，等待原看板链接或页面权限。 [联合快照](../hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-01.json)

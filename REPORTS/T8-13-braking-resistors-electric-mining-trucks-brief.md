@@ -1,7 +1,7 @@
 # T8-13 开题＋大纲 — Braking Resistors for Electric Mining Trucks（2026-12-04）
 
 > 阶段：今日只到开题＋大纲，不写正文。系列：T8 制动电阻 30 篇 · 支柱 C 应用场景 第 13 篇（支柱 C 第一篇）。
-> **主词未锁定**：2026-12-04 SEMrush 节点 5 实测，braking resistor for mining truck 与 mining truck braking resistor 美国库全部无数据。按"无量词不开题"，正文暂不写，等明日查词 3 备选词复核值。
+> **主词未锁定**。12 月 4 日复核后，两条主词和三条备选在 Semrush 美国库均无可用搜索量。保留应用选题和大纲，正文与配图继续排队。
 
 ## 一、立项卡
 
@@ -11,13 +11,13 @@
 | 英文题 | Braking Resistors for Electric Mining Trucks |
 | 中文题 | 矿卡制动电阻 |
 | 主词 | **未锁定**——2026-12-04 SEMrush 节点 5 实测：braking resistor for mining truck、mining truck braking resistor 美国库全部无数据（只得 KD，无搜索量）；按"无量词不开题"，正文暂不写 |
-| 明日查词备选（3 个，不编量） | braking resistors for mining trucks、mining truck dynamic braking resistor、electric mining truck braking resistor |
+| 已查备选词 | braking resistors for mining trucks、mining truck dynamic braking resistor、electric mining truck braking resistor。美国库均无可用搜索量 |
 | 长尾词 | 无量数据，待查词后补 |
 | 意图 | 应用选型（application / selection），商业意图 |
 | 承接页 | 制动电阻产品页 https://evbtms.com/products/braking-resistor/ ；次链：矿卡应用页 https://evbtms.com/electric-mining-truck/ （200 已核） |
 | 目标读者 | 纯电动矿卡 OEM 与集成商、矿山设备电动化项目方，在矿卡下坡工况选制动电阻 |
 | 买家问题 | 矿卡满载上坡、空载下坡，电池满电下坡时再生制动无处去，怎么办？一只 140 kW 液冷电阻够不够？粉尘、振动、严寒环境下电阻怎么选？ |
-| 一句话主张 | 矿卡的关键不在电阻本身，在下坡工况——电池满电时电阻是唯一出路；140 kW 连续 20 分钟是这只电阻的额定值，买家的第一步是按自己的坡道、载重、车速算出下坡持续功率，再对额定值 |
+| 一句话主张 | 先核实下坡时电池可接收的回馈功率，以及车辆如何分配剩余制动能量。采用制动电阻的方案，再依据整车工况与具体电阻的额定条件评估 |
 | 目标 | 占位纯电动矿卡制动电阻空白（SERP 无人写）；承接 T8-7／T8-8／T8-9／T8-10／T8-11／T8-12 的内链枢纽；冲 GEO Q5（矿卡热管理：Q5 只有 Gemini 提 EVLINK 第 3 位、无链接，ChatGPT 零）；文末项目输入清单导向询盘 |
 | Slug（发布时显式设定，写稿时定稿） | braking-resistors-electric-mining-trucks（发布前须 wp-json＋前台 404 复核空闲） |
 | 分类 | Guide |
@@ -103,7 +103,7 @@
 **H1：** Braking Resistors for Electric Mining Trucks
 
 ### H2-1：先给结论——矿卡的关键在下坡，不在电阻
-- 开头 50–100 词直接答案：纯电动矿卡满载上坡、空载下坡；下坡时电池满电，再生制动无处去，电阻是唯一出路；HVH-R1402 140 kW 连续 20 分钟是额定值，买家第一步是按自己的坡道、载重、车速算下坡持续功率，再对额定值。
+- 开头 50–100 词直接答案：用一个下坡运输循环说明哪些时段的回馈会受电池充电能力限制。若整车设计配有电阻回路，说明它与其他制动路径的职责，并按持续时间、冷却条件和额定值评估匹配。
 - 点明本文要回答的三个问题（买家问题原文）。
 
 ### H2-2：纯电动矿卡的工况长什么样（满载上、空载下）
@@ -143,7 +143,7 @@
 - 内链：T8-1 选型指南、矿卡应用页。
 
 ### FAQ（5 问，避开 T8-9 已答原题，写稿时定稿）
-1. 矿卡电池满电下坡，再生制动是不是就没了？（答：电池满电时再生制动无处去，电阻接手；Volvo 备案与 INVT 表述）
+1. 矿卡电池满电下坡，再生制动是不是就没了？（答：回馈可能受限，车上如何承接剩余制动由整车架构决定。INVT 的电阻方案是其中一个例子。）
 2. 一只 140 kW 电阻够一辆矿卡用吗？（答：按坡道、载重、车速算下坡持续功率，再对 140 kW 额定值；不够用是项目问题，不自行并联）
 3. 矿卡的电阻为什么用液冷不用风冷？（答：粉尘堵风道、风扇易损；液冷 172 L/min、168 MJ）
 4. 超大型柴油-电动矿卡也能用这只电阻吗？（答：不在同一量级，4.5–5 MW 是另一类产品；本文只写纯电动矿卡）
@@ -165,11 +165,11 @@
 - 内链（2026-12-04 逐条 curl 核验 200）：制动电阻产品页 https://evbtms.com/products/braking-resistor/ 、矿卡应用页 https://evbtms.com/electric-mining-truck/ 、T8-1 选型指南 https://evbtms.com/how-to-size-braking-resistor-electric-bus-truck/ 、T8-2 阻值计算 https://evbtms.com/braking-resistor-resistance-calculation/ 、T8-3 连续 vs 峰值 https://evbtms.com/continuous-vs-peak-power-braking-resistor/ 、T8-5 占空比 https://evbtms.com/duty-cycle-braking-resistor-sizing/ 、T8-7 原理篇 https://evbtms.com/how-braking-resistors-work-electric-vehicles/ 、T8-8 故障诊断 https://evbtms.com/brake-chopper-fault-diagnosis/ 、T8-9 电池满电 https://evbtms.com/regen-braking-energy-battery-full/ 、T8-10 类型与安装 https://evbtms.com/braking-resistor-types-and-installation-guide/ 、T8-11 NTC＋HVIL https://evbtms.com/ntc-temperature-sensing-hvil-braking-resistor-safety-loop/ 、T8-12 集成 vs 分体 https://evbtms.com/integrated-vs-split-chopper-brake-architectures/ ；DAILY-1204（今日矿卡热管理角）发布后互链。发布前逐条再核验目标页真实存在。
 - 特色图：⚠️ 缺口——媒体库仅 1 张 HVH-R1402 实物图（9971，已用于 T8-10／T8-11），T8-12 无图发布；**正文与特色图等 Peter 给新图；不重复用图 9971、不代用 AI 图**。本篇是 T8 线第 2 个无图缺口（T8-12 之后）。
 - 检测：路线 A（测一次 ZeroGPT 两半；过线直发，不过线当天早上特批直发）；DeepL 中转冻结，本次不走。
-- 发布：**主词未锁定——写稿前须先拿到明日查词 3 备选词的复核值**；有量则锁定主词、写稿；若 3 备选词均无量，选题不动、报 Peter 定新主词或换选题角（同 PTC-1202 口径）；slug 显式设定 braking-resistors-electric-mining-trucks（写稿时定稿，发布前须 wp-json＋前台 404 复核空闲）；发布后 wp-json＋前台双核验（标题／H1／特色图／内链）；回填管线表 T8-13 行。
+- 发布：**主词未锁定，三条备选均无可用搜索量**。保留技术大纲，待出现符合矿卡制动电阻采购意图的搜索证据或用户另定方向后再安排正文；slug 显式设定 braking-resistors-electric-mining-trucks（写稿时定稿，发布前须 wp-json＋前台 404 复核空闲）；发布后 wp-json＋前台双核验（标题／H1／特色图／内链）；回填管线表 T8-13 行。
 
 ## 六、待确认／下一步
 
-1. 明日查词 3 备选词（braking resistors for mining trucks、mining truck dynamic braking resistor、electric mining truck braking resistor）：复核回来后写进词表；有量则锁定主词、写稿；均无量则报 Peter 定。
+1. 三条备选已复核。`braking resistors for mining trucks`、`mining truck dynamic braking resistor` 由 Codex 以 Semrush 美国库查询，均未返回数据。`electric mining truck braking resistor` 沿用当天 Muse 的无量记录。
 2. 特色图：等 Peter 给 HVH-R1402 新实物图（T8-12 已欠 1 张，本篇是第 2 张缺口）。
 3. 正文写作档：今日只到大纲；正文等主词锁定后排写作段。
 4. 写稿前须逐字复核 T8-8 原文的三不做表述与 T8-9 的"电池满电"机制段，避免重复。

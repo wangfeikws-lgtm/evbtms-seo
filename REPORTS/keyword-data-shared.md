@@ -542,3 +542,18 @@ PTC 补充结论：留词新增 24 条（11 条 KD≤29＋13 条 KD 不可用有
 | dual flow PTC coolant heater | 无数据 | 无数据 | 2026-12-04 | Codex | D 系列详情页承接，新文章候选待核。 |
 
 [查询与交接记录](EVLINK-2026-12-04-morning-delivery.md)
+
+## 2026-12-04 T8-13 与 PTC-1202 补查
+
+Semrush 美国库逐词读取，记录人 Codex。该表的“无数据”代表查询未返回可用记录。
+
+| 关键词 | 美国月量 | 工作去向 |
+|---|---:|---|
+| braking resistors for mining trucks | 无数据 | T8-13 备选，留在现有大纲 |
+| mining truck dynamic braking resistor | 无数据 | T8-13 备选，留在现有大纲 |
+| ptc heater troubleshooting | 无数据 | PTC-1202 改题候选 |
+| ptc heater testing | 无数据 | PTC-1202 改题候选 |
+| coolant heater not working | 无数据 | PTC-1202 改题候选 |
+| ptc heater failure | 0 | PTC-1202 改题候选 |
+
+[结论与发布状态](EVLINK-2026-12-04-site-follow-up.md)
