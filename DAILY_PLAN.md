@@ -2,7 +2,7 @@
 
 > **上周五对账（12-04，死线 11:30）**：✅ DAILY-1204 已发布 post 10879《Mining Truck Thermal Management: What an Electric Haul Truck Actually Needs》（主词 mining truck thermal management，美国 10/月，ZeroGPT 两半 100% 路线 A 特批直发；特色图 Peter 点选 AI 矿卡工况示意图，媒体 10884，前台核验通过）；✅ T8-13 开题＋大纲完成（《Braking Resistors for Electric Mining Trucks》，主词未锁定）；✅ 查词两轮共 10 词、2 个有量（mining truck thermal management 10/月、electric mining truck 110/月），共享词表累计有量词 352→354；✅ GSC/GA4 联合快照更新至 12-01（28 天 GSC 36 点击／2,883 曝光／1.25%／27.1，GA4 249 会话／101 参与）；✅ Plan B 已决：三合一控制器 Google Ads 暂不投放，继续纯 SEO；✅ D 系列目录 23 配置逐项核验（9 系列锚点齐，A7/B5/D1/E1/H2/K1/Q4/W1/Z1＝23）；✅ 第四次周五复盘交付。**12-04 下午新增（Codex 署名 6 笔提交，与 Peter 12-02「砍了停派」决定冲突，来源待 Peter 确认）**：Q 系列 1100V 全站复核（151 页扫描、12 页 30 处已修）、PTC-1202 寿命 FAQ 并入 PTC 选型指南上线、PTC 选型页 SEO 标题核验、首页页脚＋BTMS 核查、两篇特色图换 WebP、390px 三合一／HVCH 手机询盘实测；T8-13 余下 2 备选词已查齐均无数据，制动电阻补查到 210/月通用词（未具名）。**周末**：GSC 登录会话失效（周六、周日日检均未取到数据，最后有效数据为 12-04 读数、覆盖至 12-01），等 Peter 本人重登后补取。
 >
-> **今日（周一 12-07）**：12 月翻倍周期 1 第七天（12/01–12/10，目标 28 天读数 40 点击，现 36、差 4，12/10 早读数收口）；GSC 日检依赖 Peter 重登，重登后补取＋周趋势小结；社媒周一补发与批准归社媒旁聊；11:35 大屏每日收口更新。明日 12-08 GEO 第 7 周周测（llms.txt v2 首测，目标 Q1 破零、提及 7/12→8/12），今日备好。
+> **今日（周一 12-07）**：12 月翻倍周期 1 第七天（12/01–12/10，目标 28 天读数 40 点击，现 36、差 4，12/10 早读数收口）；GSC/GA4 数据已向 Codex 索取每日快照，拿到后补周趋势小结；社媒周一补发与批准归社媒旁聊；11:35 大屏每日收口更新。明日 12-08 GEO 第 7 周周测（llms.txt v2 首测，目标 Q1 破零、提及 7/12→8/12），今日备好。
 >
 > **老站移交（Peter 2026-11-06 定）**：老站 evptc.com 自 11-06 起由新招人员专管，Peter 本人不再负责老站；Muse 与 Codex 后面不再管老站的打理——T12 文章、老站页面优化、evptc 的 GSC/索引跟进一律停。
 
@@ -21,8 +21,8 @@
 ### P0-4 每天查词 3 词（Muse）
 - 新主词候选 3 词（DAILY-1207／PTC-1203 方向），记共享词表 REPORTS/keyword-data-shared.md 并推仓库。不重查 T8-13／PTC-1202 旧候选（已查齐均无数据）。SEMrush 浏览器后台逐个查词，只读、不批量抓取；节点报错回用户中心换节点。
 
-### P0-5 GSC 日检＋周趋势小结（依赖 Peter 重登）
-- 登录会话周末失效：Peter 本人重登（密码＋两步验证）后补取 7 天／28 天点击／曝光／CTR／排名、Top 词／页、收录变化，并补周趋势小结（近 7 天 vs 前 7 天）；取到新数据后更新 SEO 看板 Space（seo-kan-ban）数字。重登前不反复尝试。
+### P0-5 GSC/GA4 日检＋周趋势小结（向 Codex 索取数据）
+- Peter 2026-12-07 09:51 定：Codex 可以每天读取数据，Muse 直接向 Codex 要。已在 TASKS.md 顶节＋REPORTS/codex-gsc-ga4-daily-data-request-2026-12-07.md 发出索取：Codex 每天上午交 GSC＋GA4 联合快照，今天先补最新一份（上一份截至 2026-12-01）。拿到后补周趋势小结（近 7 天 vs 前 7 天）并更新 SEO 看板 Space（seo-kan-ban）数字。
 
 ### P1-1 独立站优化 10:15–11:15（固定 1 小时）（Muse）
 1. **HVCH 产品页攻坚启动**（产品页攻坚第二周）：内链＋标题/描述＋询盘入口；改页面附改前改后对照报 Peter，改了不如以前不行。
@@ -47,4 +47,4 @@
 - 判完成／未完成须公开面实证（URL 状态＋wp-json），不只看仓库状态字；报发布链接前逐字核对 wp-json 的 slug／link；内链发布前先核验目标页真实存在，不猜 slug。
 
 ## 需 Peter 定
-① GSC 重登（密码＋两步验证，本人操作，重登后我补取日检＋周趋势小结）；② Codex 周五下午 6 笔署名提交来源确认（是否恢复派工）；③ PTC-1202 新主词、T8-13 新主词或换角；④ T8 实物图再给 1 张 HVH-R1402 实物图；⑤ LinkedIn 写稿＋发布归属（转 Muse 还是先停）、GA4 快照新来源；⑥ 1100V 定制型号工程签认；⑦ 社媒周末补发与批准（社媒旁聊）；⑧ GTP 登录卡、Ecer 密码重置、TendersGo 登录卡；⑨ FirmsDirectory 认领、GetSourceDirect 前两个免费名额；⑩ Chrome 插件装完通知；⑪ HVCH 知识库、Enterprise League 5 张图；⑫ PTC-1110 关闭还是再补、预热文 P1、社媒周末修法二选一。
+① GSC/GA4 数据已向 Codex 索取每日快照（Peter 09:51 定），等 Codex 交付；② Codex 周五下午 6 笔署名提交来源确认（是否恢复派工）；③ PTC-1202 新主词、T8-13 新主词或换角；④ T8 实物图再给 1 张 HVH-R1402 实物图；⑤ LinkedIn 写稿＋发布归属（转 Muse 还是先停）、GA4 快照新来源；⑥ 1100V 定制型号工程签认；⑦ 社媒周末补发与批准（社媒旁聊）；⑧ GTP 登录卡、Ecer 密码重置、TendersGo 登录卡；⑨ FirmsDirectory 认领、GetSourceDirect 前两个免费名额；⑩ Chrome 插件装完通知；⑪ HVCH 知识库、Enterprise League 5 张图；⑫ PTC-1110 关闭还是再补、预热文 P1、社媒周末修法二选一。
