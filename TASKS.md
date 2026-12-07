@@ -13,7 +13,7 @@
 
 ## 📋 2026-12-07（周一）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-07 一致）
 
-> **12-07 站内优化上线｜REVIEW**：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
+> **12-07 站内优化上线｜VERIFIED**（2026-12-07 Muse 主代理复核通过：HVCH 产品页前台 HTML 中「View the full coolant heater model range」实际指向 https://evbtms.com/products/high-voltage-coolant-heater/high-voltage/ 并返回 200，页面源码无 /models/ 链接，巡检浏览器所见 404 为旧缓存；新搜索描述与验收报告改后版逐字一致；新联系文案与制动电阻原理文两处链接巡检已核在位）：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
 
 > **Codex 数据索取（Peter 2026-12-07 09:51 定）**：Codex 可以每天读取数据，请 Codex 每天上午交付最新 GSC＋GA4 联合快照到 `hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-YYYY-MM-DD.json`（GSC 7/28 天点击、曝光、CTR、排名、Top 词/页、收录数；GA4 7/28 天会话、参与、Top 落地页）；今天先补最新一份，上一份截至 2026-12-01。详见 [索取单](REPORTS/codex-gsc-ga4-daily-data-request-2026-12-07.md)。
 
