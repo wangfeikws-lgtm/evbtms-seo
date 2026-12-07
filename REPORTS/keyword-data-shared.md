@@ -565,3 +565,17 @@ Semrush 美国库逐词核查，记录人 Codex。dynamic braking resistor 为 2
 ## 2026-12-04 矿卡相关词补核
 
 Codex 逐词复核 Semrush 美国库。haul truck braking resistor、mining truck brake resistor、mining truck retarder 均未返回数据。保留 T8-13 大纲，主词仍待适配证据。
+
+## 2026-12-07 high voltage water heater 词簇查词（Peter 定布局前 20）
+
+Semrush 美国库逐词读取（节点 4→7 换节点复查），记录人 Muse。KD 与意图页面均显示不可用，不编数。
+
+| 关键词 | 美国月量 | 全球量 | KD | 意图 | CPC | 竞争密度 | 结论 |
+|---|---:|---:|---|---|---:|---:|---|
+| high voltage water heater | 20 | 140 | 不可用 | 不可用 | $0 | 0.63 | 有量，Peter 定布局独立站、目标前 20，规划专门承接页 |
+| high-voltage water heater | 20 | 140 | 不可用 | 不可用 | $0 | 0.63 | 与上同词（连字符变体），不重复计数 |
+| ptc water heater | 20 | 210 | 不可用 | 不可用 | $0 | 0.12 | 有量，同簇支撑词 |
+| high voltage ptc water heater | 无数据 | 无数据 | 不可用 | 不可用 | 无数据 | 无数据 | 无量，30 天内不重查 |
+| electric vehicle water heater | 0 | 无数据 | 不可用 | 不可用 | $0 | 0 | 无量，30 天内不重查 |
+
+累计有量词 354→356 项（新增 high voltage water heater、ptc water heater）。
