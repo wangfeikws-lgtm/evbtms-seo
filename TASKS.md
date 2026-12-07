@@ -15,6 +15,8 @@
 
 > **12-07 站内优化上线｜VERIFIED**（2026-12-07 Muse 主代理复核通过：HVCH 产品页前台 HTML 中「View the full coolant heater model range」实际指向 https://evbtms.com/products/high-voltage-coolant-heater/high-voltage/ 并返回 200，页面源码无 /models/ 链接，巡检浏览器所见 404 为旧缓存；新搜索描述与验收报告改后版逐字一致；新联系文案与制动电阻原理文两处链接巡检已核在位）：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
 
+> **查词索取（Peter 2026-12-07 13:02 定）**：请 Codex 查 high voltage water heater、high-voltage water heater、ptc water heater、high voltage ptc water heater、electric vehicle water heater 的美国月搜索量、全球量、KD%、意图、CPC（无数据也写明），结果记入共享词表 REPORTS/keyword-data-shared.md。Peter 要把 high voltage water heater 布局到独立站并做到前 20 名，Muse 规划承接页。
+>
 > **Codex 数据索取（Peter 2026-12-07 09:51 定）**：Codex 可以每天读取数据，请 Codex 每天上午交付最新 GSC＋GA4 联合快照到 `hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-YYYY-MM-DD.json`（GSC 7/28 天点击、曝光、CTR、排名、Top 词/页、收录数；GA4 7/28 天会话、参与、Top 落地页）；今天先补最新一份，上一份截至 2026-12-01。详见 [索取单](REPORTS/codex-gsc-ga4-daily-data-request-2026-12-07.md)。
 
 > **上周五对账（12-04）**：DAILY-1204 已发布 post 10879（主词 mining truck thermal management 10/月，路线 A 特批，特色图媒体 10884 Peter 点选）；T8-13 开题＋大纲完成（主词未锁定）；查词两轮 10 词、2 个有量，累计有量词 352→354；GSC/GA4 联合快照至 12-01（28 天 36 点击／2,883 曝光，GA4 249 会话）；Plan B 已决暂不投广告；D 系列目录 23 配置核验完成；第四次周五复盘交付。**12-04 下午 Codex 署名 6 笔提交**（Q 系列 1100V 全站复核、PTC-1202 寿命 FAQ 并入选型指南上线、选型页标题核验、页脚＋BTMS 核查、两篇特色图换 WebP、390px 手机询盘实测）与 Peter 12-02「砍了停派」冲突，**来源待 Peter 确认**；T8-13 余下 2 备选已查齐均无数据。**周末**：GSC 登录失效，周六、周日日检未取到数据，等 Peter 重登补取。
