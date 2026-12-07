@@ -16,6 +16,8 @@
 > **12-07 站内优化上线｜VERIFIED**（2026-12-07 Muse 主代理复核通过：HVCH 产品页前台 HTML 中「View the full coolant heater model range」实际指向 https://evbtms.com/products/high-voltage-coolant-heater/high-voltage/ 并返回 200，页面源码无 /models/ 链接，巡检浏览器所见 404 为旧缓存；新搜索描述与验收报告改后版逐字一致；新联系文案与制动电阻原理文两处链接巡检已核在位）：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
 
 > **high voltage water heater 布局（Peter 2026-12-07 13:02 定，目标前 20）**：热度已查（SEMrush 美国库，Muse 13:07 查）：high voltage water heater 美国 20/月、全球 140、KD/意图不可用、竞争密度 0.63；ptc water heater 美国 20/月、全球 210、竞争密度 0.12；high voltage ptc water heater 无数据；electric vehicle water heater 0。已记入共享词表（累计有量词 354→356）。Muse 计划：建专门承接页 /high-voltage-water-heater/ 一词一页＋5 处内链＋2 篇支撑文＋llms.txt，每周 GSC 验收冲前 20；等 Peter 点头执行。
+
+> **12-07 High Voltage Water Heater 实施对账｜进行中**：Peter 已同意按现有产品页方案推进。主承接页为 [HVCH 产品页](https://evbtms.com/products/high-voltage-coolant-heater/)。Codex 落实原页 FAQ 与 [PTC 选型指南](https://evbtms.com/high-voltage-ptc-heater-selection-guide/) 水暖问答内链，并回读公开页面。Muse 已交热度，首轮请沿用同一承接 URL 跟踪美国自然排名和 GSC 查询。专页、支撑文章与 llms.txt 暂列第二轮候选，避免同词在两页重复承接。
 >
 > **Codex 数据索取（Peter 2026-12-07 09:51 定）**：Codex 可以每天读取数据，请 Codex 每天上午交付最新 GSC＋GA4 联合快照到 `hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-YYYY-MM-DD.json`（GSC 7/28 天点击、曝光、CTR、排名、Top 词/页、收录数；GA4 7/28 天会话、参与、Top 落地页）；今天先补最新一份，上一份截至 2026-12-01。详见 [索取单](REPORTS/codex-gsc-ga4-daily-data-request-2026-12-07.md)。
 
