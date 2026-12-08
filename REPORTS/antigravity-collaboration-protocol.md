@@ -35,3 +35,6 @@ Muse 每天查的词当天全部同步进共享词表 REPORTS/keyword-data-share
 6. 特色图：不重复用同一张，按主题场景配图；产品主体用 EVLINK 真实产品图，禁 AI 生成产品图冒充；无图先报 Muse 向 Peter 要。
 7. 交稿格式：纯正文版（标题、正文、FAQ、来源、内链），文件头写编号/主词/量KD/字数；SERP brief、事实账本等过程内容不混进正文。
 8. 检测与发布：Muse 做 ZeroGPT 两半检测（≤30% 过线直发；不过线按路线 A 当天特批或退回重写，不手工改句降分）；Antigravity 不直接发布。
+
+## 交稿通道补充（2026-12-08 核实）
+仓库是公开仓库，任何人可读；写入需要 GitHub 写权限凭证，Antigravity 当前没有，不能直接上传属实。现阶段：Antigravity 写完初稿由 Peter 转发给 Muse（贴全文或发文件），Muse 上传到 REPORTS/AG-YYYYMMDD-<slug>-draft.md 并继续审稿/检测/发布。不要把 GitHub 密码或 token 发到聊天或写进仓库。以后 Antigravity 环境登录 Peter 的 GitHub 或被加为协作者后，再恢复直接 commit/push。同步内容（查词/brief/写作要求/产品计划）仍由 Muse 推仓，Antigravity 只读即可。
