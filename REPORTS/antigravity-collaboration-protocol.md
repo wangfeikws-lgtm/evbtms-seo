@@ -22,3 +22,6 @@ Muse 收到后审稿＋检测：过线直接发布并回填管线表；不过线
 
 ## 状态流转
 READY（已派工）→ DOING（Antigravity 写稿中）→ REVIEW（已交稿待 Muse 审）→ VERIFIED（已发布核验）／退回 READY（写明问题）。
+
+## 查词同步（Peter 2026-12-08 定）
+Muse 每天查的词当天全部同步进共享词表 REPORTS/keyword-data-shared.md 并推仓，Antigravity 写稿前先读词表最新版选词/核量；新查到的有量词由 Muse 排进写稿包或派工，不只查不落地。
