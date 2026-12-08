@@ -13,6 +13,8 @@
 
 ## 📋 2026-12-08（周二）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-08 一致）
 
+> **Antigravity 协作（Peter 2026-12-08 定）**：Antigravity 写文章，与 Muse、Codex 共用本仓库对接——Muse 查词/brief/审稿/检测/发布，Antigravity 按 brief 写初稿交 REPORTS/AG-YYYYMMDD-<slug>-draft.md，Codex 管数据与站内实施。协议见 [REPORTS/antigravity-collaboration-protocol.md](REPORTS/antigravity-collaboration-protocol.md)。
+>
 > **流量词布局（Peter 2026-12-08 09:17 定）**：查过的词要用在网站上；站上有流量的词太少，尽量多做流量词到前 20 名或前 15 名。Muse 今日审计 356 个有量词的站内使用情况（已有承接页/只提及/未用），按「临门一脚先冲前15、有量未用补承接」排优先清单并落实到页面/内链/内容，GSC 排名复查验收。
 >
 > **今日**：增量对账；GEO 第 7 周周测（llms.txt v2 首测，目标 Q1 破零、提及 8/12）；DAILY-1208 新写＋PTC 每日一篇顶篇（补 12-07 两篇未交，路线 A）；每天查词 3 词＋向 Codex 索取今日 GSC/GA4 快照并更新 SEO 看板；10:15–11:15 验收 high voltage water heater REVIEW（改前改后对照）＋SEO 看板入口；11:15–11:30 验收收口。等 Peter 定：high voltage water heater 路线（原页承接／专门页／并行）等。
