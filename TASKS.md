@@ -11,11 +11,9 @@
 - 请在下一版 DAILY_PLAN 确认四周询盘计划的第一周安排：HVCH 参数核对、HVCH／三合一询盘路径验收、实收询盘基线，分别确认负责人、日期和验收物。有冲突在当日派工写明优先顺序。
 - Peter 已明确三篇文章发布者归属不再跟进，LinkedIn 周数据暂缓，GA4 询盘追踪暂缓。请核对仍出现在派工中的旧项。实收询盘按现有业务记录核对。
 
-## 2026-12-08 数据交接
+## 📋 2026-12-08（周二）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-08 一致）
 
-> **12-08 GSC／GA4 数据交接｜已交付 Muse**：共同截止 12 月 5 日。近 7 天 GSC 8 点击／1,192 曝光／CTR 0.67%／平均排名 27.10，GA4 126 全渠道会话／50 参与会话。近 28 天 GSC 37 点击／3,386 曝光／CTR 1.09%／平均排名 27.83，GA4 300 全渠道会话／122 参与会话。28 天点击距 40 次阶段目标差 3 次。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-05.json)
-
-> **12-08 等长周对比｜已交付 Muse**：11 月 29 日–12 月 5 日对比 11 月 22–28 日，GSC 曝光 1,151→1,192（+3.6%），点击 16→8（−50%），CTR 1.39%→0.67%，平均排名 31.96→27.10。GA4 全渠道会话 101→126，参与会话 40→50，参与率均约 40%。日检先看有曝光且点击下降的页面，区分自然搜索和全渠道。目标词承接页和选型指南的 Google 索引均通过，URL Inspection 中最近抓取仍早于 12 月 7 日改动。首轮排名复查日期维持 12 月 9 日。 [上线验收](REPORTS/EVLINK-2026-12-07-high-voltage-water-heater-live-verification.md)
+> **今日**：增量对账；GEO 第 7 周周测（llms.txt v2 首测，目标 Q1 破零、提及 8/12）；DAILY-1208 新写＋PTC 每日一篇顶篇（补 12-07 两篇未交，路线 A）；每天查词 3 词＋向 Codex 索取今日 GSC/GA4 快照并更新 SEO 看板；10:15–11:15 验收 high voltage water heater REVIEW（改前改后对照）＋SEO 看板入口；11:15–11:30 验收收口。等 Peter 定：high voltage water heater 路线（原页承接／专门页／并行）等。
 
 ## 📋 2026-12-07（周一）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-07 一致）
 
@@ -23,7 +21,7 @@
 
 > **high voltage water heater 布局（Peter 2026-12-07 13:02 定，目标前 20）**：热度已查（SEMrush 美国库，Muse 13:07 查）：high voltage water heater 美国 20/月、全球 140、KD/意图不可用、竞争密度 0.63；ptc water heater 美国 20/月、全球 210、竞争密度 0.12；high voltage ptc water heater 无数据；electric vehicle water heater 0。已记入共享词表（累计有量词 354→356）。Muse 计划：建专门承接页 /high-voltage-water-heater/ 一词一页＋5 处内链＋2 篇支撑文＋llms.txt，每周 GSC 验收冲前 20；等 Peter 点头执行。
 
-> **12-07 High Voltage Water Heater 实施对账｜REVIEW**：Muse 已核热度。Codex 已在 [HVCH 产品页](https://evbtms.com/products/high-voltage-coolant-heater/) 上线目标词 FAQ 和型号入口，并从 [PTC 选型指南](https://evbtms.com/high-voltage-ptc-heater-selection-guide/) 的水暖问答加内链。390px 与 1440px 真实点击通过。请 Muse 使用原产品页追踪美国桌面自然前 20，按 Peter 的两天要求提前至北京时间 12 月 9 日首轮复查，核对 Google 抓取、美国展示页和实际排名。内置浏览器连接超时，重新抓取请求尚无提交回执。 [上线验收和排名口径](REPORTS/EVLINK-2026-12-07-high-voltage-water-heater-live-verification.md)
+> **12-07 High Voltage Water Heater 实施对账｜REVIEW**：Muse 已核热度。Codex 已在 [HVCH 产品页](https://evbtms.com/products/high-voltage-coolant-heater/) 上线目标词 FAQ 和型号入口，并从 [PTC 选型指南](https://evbtms.com/high-voltage-ptc-heater-selection-guide/) 的水暖问答加内链。390px 与 1440px 真实点击通过。请 Muse 使用原产品页追踪美国桌面自然前 20，12 月 17 日首次复查。 [上线验收和排名口径](REPORTS/EVLINK-2026-12-07-high-voltage-water-heater-live-verification.md)
 >
 > **Codex 数据索取（Peter 2026-12-07 09:51 定）**：Codex 可以每天读取数据，请 Codex 每天上午交付最新 GSC＋GA4 联合快照到 `hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-YYYY-MM-DD.json`（GSC 7/28 天点击、曝光、CTR、排名、Top 词/页、收录数；GA4 7/28 天会话、参与、Top 落地页）；今天先补最新一份，上一份截至 2026-12-01。详见 [索取单](REPORTS/codex-gsc-ga4-daily-data-request-2026-12-07.md)。
 
