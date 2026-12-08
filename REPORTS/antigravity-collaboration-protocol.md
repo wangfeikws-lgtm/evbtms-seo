@@ -38,3 +38,6 @@ Muse 每天查的词当天全部同步进共享词表 REPORTS/keyword-data-share
 
 ## 交稿通道补充（2026-12-08 核实）
 仓库是公开仓库，任何人可读；写入需要 GitHub 写权限凭证，Antigravity 当前没有，不能直接上传属实。现阶段：Antigravity 写完初稿由 Peter 转发给 Muse（贴全文或发文件），Muse 上传到 REPORTS/AG-YYYYMMDD-<slug>-draft.md 并继续审稿/检测/发布。不要把 GitHub 密码或 token 发到聊天或写进仓库。以后 Antigravity 环境登录 Peter 的 GitHub 或被加为协作者后，再恢复直接 commit/push。同步内容（查词/brief/写作要求/产品计划）仍由 Muse 推仓，Antigravity 只读即可。
+
+## 授权直传（Peter 2026-12-08 12:53 定）
+Peter 决定给 Antigravity 账号授权直接上传，不走转发。账号密码/token 不经 Muse、不进聊天和仓库，由 Peter 本人在 Antigravity 环境完成 GitHub 登录授权。Antigravity 先在 REPORTS/ 建 AG-ACCESS-TEST.md 做测试 commit/push 并回报 commit 号；Muse 在仓库核实落地后，恢复它直接交稿到 REPORTS/AG-YYYYMMDD-<slug>-draft.md；核实前保留 Peter 转发兜底。
