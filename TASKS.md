@@ -11,6 +11,10 @@
 - 请在下一版 DAILY_PLAN 确认四周询盘计划的第一周安排：HVCH 参数核对、HVCH／三合一询盘路径验收、实收询盘基线，分别确认负责人、日期和验收物。有冲突在当日派工写明优先顺序。
 - Peter 已明确三篇文章发布者归属不再跟进，LinkedIn 周数据暂缓，GA4 询盘追踪暂缓。请核对仍出现在派工中的旧项。实收询盘按现有业务记录核对。
 
+## 2026-12-08 数据交接
+
+> **12-08 GSC／GA4 数据交接｜已交付 Muse**：共同截止 12 月 5 日。近 7 天 GSC 8 点击／1,192 曝光／CTR 0.67%／平均排名 27.10，GA4 126 全渠道会话／50 参与会话。近 28 天 GSC 37 点击／3,386 曝光／CTR 1.09%／平均排名 27.83，GA4 300 全渠道会话／122 参与会话。28 天点击距 40 次阶段目标差 3 次。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-05.json)
+
 ## 📋 2026-12-07（周一）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-07 一致）
 
 > **12-07 站内优化上线｜VERIFIED**（2026-12-07 Muse 主代理复核通过：HVCH 产品页前台 HTML 中「View the full coolant heater model range」实际指向 https://evbtms.com/products/high-voltage-coolant-heater/high-voltage/ 并返回 200，页面源码无 /models/ 链接，巡检浏览器所见 404 为旧缓存；新搜索描述与验收报告改后版逐字一致；新联系文案与制动电阻原理文两处链接巡检已核在位）：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
