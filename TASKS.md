@@ -15,6 +15,8 @@
 
 > **12-08 GSC／GA4 数据交接｜已交付 Muse**：共同截止 12 月 5 日。近 7 天 GSC 8 点击／1,192 曝光／CTR 0.67%／平均排名 27.10，GA4 126 全渠道会话／50 参与会话。近 28 天 GSC 37 点击／3,386 曝光／CTR 1.09%／平均排名 27.83，GA4 300 全渠道会话／122 参与会话。28 天点击距 40 次阶段目标差 3 次。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-05.json)
 
+> **12-08 等长周对比｜已交付 Muse**：11 月 29 日–12 月 5 日对比 11 月 22–28 日，GSC 曝光 1,151→1,192（+3.6%），点击 16→8（−50%），CTR 1.39%→0.67%，平均排名 31.96→27.10。GA4 全渠道会话 101→126，参与会话 40→50，参与率均约 40%。日检先看有曝光且点击下降的页面，区分自然搜索和全渠道。目标词承接页和选型指南的 Google 索引均通过，URL Inspection 中最近抓取仍早于 12 月 7 日改动。首轮排名复查日期维持 12 月 9 日。 [上线验收](REPORTS/EVLINK-2026-12-07-high-voltage-water-heater-live-verification.md)
+
 ## 📋 2026-12-07（周一）当日派工（Muse 全包 — 与 DAILY_PLAN.md 2026-12-07 一致）
 
 > **12-07 站内优化上线｜VERIFIED**（2026-12-07 Muse 主代理复核通过：HVCH 产品页前台 HTML 中「View the full coolant heater model range」实际指向 https://evbtms.com/products/high-voltage-coolant-heater/high-voltage/ 并返回 200，页面源码无 /models/ 链接，巡检浏览器所见 404 为旧缓存；新搜索描述与验收报告改后版逐字一致；新联系文案与制动电阻原理文两处链接巡检已核在位）：HVCH 产品页的搜索描述、首屏联系文案、型号目录入口和制动电阻原理文的两处正文链接已更新。公开页回读及 390px／1440px 检查通过。GSC／GA4 日检已通过既有只读接口取数。经 Peter 确认，7 天、28 天及热门查询／落地页汇总已按公开范围入仓。 [联合快照](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-04.json) 两篇新稿仍按当日派工对账。 [公开上线验收](REPORTS/EVLINK-2026-12-07-priority-pages-live-verification.md) · [文章候选词补查](REPORTS/EVLINK-2026-12-07-article-candidate-keywords.md)
