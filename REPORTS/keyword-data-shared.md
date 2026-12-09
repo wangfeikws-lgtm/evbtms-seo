@@ -579,3 +579,43 @@ Semrush 美国库逐词读取（节点 4→7 换节点复查），记录人 Muse
 | electric vehicle water heater | 0 | 无数据 | 不可用 | 不可用 | $0 | 0 | 无量，30 天内不重查 |
 
 累计有量词 354→356 项（新增 high voltage water heater、ptc water heater）。
+
+## 2026-12-07 上午查词补记（PTC-1202 备选，2026-12-08 补回）
+
+Semrush 美国库逐词读取（节点 5 前两词，第 3 词报错换节点 4），记录人 Muse。本地待推版曾缺此节，2026-12-08 按当日运行记录补回，避免 30 天内重查。
+
+| 关键词 | 美国月量 | 全球量 | KD | 意图 | CPC | 结论 |
+|---|---:|---:|---|---|---|---|
+| ptc heater life expectancy | 无数据 | 无数据 | 不可用 | 不可用 | 不可用 | 无量，30 天内不重查 |
+| ptc heater durability | 无数据 | 无数据 | 不可用 | 不可用 | 不可用 | 无量，30 天内不重查 |
+| high voltage heater lifespan | 无数据 | 无数据 | 不可用 | 不可用 | 不可用 | 无量，30 天内不重查 |
+
+## 2026-12-08 查词（PTC-1202 余下备选＋水暖词簇）
+
+Semrush 美国库关键词概览逐词只读（节点 11；默认节点 7 设备数限制、节点 8 只显示定制套餐无指标、节点 1 套餐不可用，换节点 11 正常；全程无 Cap；订阅至 2027-08-14，剩余 250 天，API 当日配额 12%→13%），记录人 Muse。
+
+| 关键词 | 美国月量 | 全球量 | KD | 意图 | CPC | 竞争密度 | 结论 |
+|---|---:|---:|---|---|---:|---:|---|
+| electric ptc heater lifespan | 无数据 | 无数据 | 不可用 | 不可用 | 不可用 | 不可用 | 无量，30 天内不重查 |
+| ptc heater maintenance | 无数据 | 无数据 | 不可用 | 不可用 | 不可用 | 不可用 | 无量，30 天内不重查 |
+| ev water heater | 0 | 20（英国 20、美国 0） | 不可用 | 不可用 | $0 | 1.00 | 美国无量，不作主词，30 天内不重查 |
+
+累计有量词仍 356 项（今日 0 新增有量词）。PTC-1202 寿命角备选 6 词至此全部查完、全部无量，主词仍未锁定，不硬发，等 Peter 定新主词或换角。
+
+## 竞对关键词差异+魔法2.0（2026-12-09，来源=竞对差异 DBK/Grayson/Webasto Untapped 1380词抄40清洗留13；魔法2.0种子 battery thermal management 抄20）
+| 词 | 美国量 | KD | 来源/竞对排名 | 承接 |
+|---|---|---|---|---|
+| ev thermal management system | 170 | 30 | webasto 11 | BTMS产品页/新文 |
+| automotive thermal management | 140 | 20 | webasto 39 | 热管理总览文 |
+| active thermal management | 110 | 19 | graysons 23 | BTMS文 |
+| ev battery heater | 90 | 26 | webasto 23 | HVCH页FAQ布局 |
+| electric motor thermal management | 70 | 6 | webasto 50 | 新文候选 |
+| integrated thermal management system | 40 | 14 | webasto 32 | 三合一页 |
+| electric heater controller | 170 | 5 | webasto 43 | 三合一/PTC控制文 |
+| automotive water heater | 140 | 13 | webasto 4 | HVCH页 |
+| electric coolant heater | 70 | 7 | webasto 2 | HVCH页FAQ布局 |
+| ptc heater for ev market | 40 | 2 | graysons 27 | PTC文 |
+| challenges managing thermal loads off-highway vehicles | 40 | 1 | graysons 3 | 工程机械文 |
+| li ion battery thermal management | 40 | 11 | 魔法2.0 | BTMS文 |
+| power electronics thermal management | 90 | 22 | 魔法2.0 | 新文候选 |
+清洗删：diesel/engine/12v coolant heater、marine、hydrogen、test chamber 等异业消费词27个。
