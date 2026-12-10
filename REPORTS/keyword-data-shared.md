@@ -619,3 +619,7 @@ Semrush 美国库关键词概览逐词只读（节点 11；默认节点 7 设备
 | li ion battery thermal management | 40 | 11 | 魔法2.0 | BTMS文 |
 | power electronics thermal management | 90 | 22 | 魔法2.0 | 新文候选 |
 清洗删：diesel/engine/12v coolant heater、marine、hydrogen、test chamber 等异业消费词27个。
+
+## 补查3词+反向链接差异（2026-12-10）
+- liquid cooled resistor 美国20/月 KD0% 信息+商务；liquid cooled resistor supplier 美国40/月 KD0%；400v coolant heater 量不可用 KD11% 商务。
+- Backlink Gap：竞对三家共有、我们没有的最佳来源 europages 各国站（AS55-71），其余多为垃圾站；我们引荐域名324个多为低质站。
