@@ -623,3 +623,7 @@ Semrush 美国库关键词概览逐词只读（节点 11；默认节点 7 设备
 ## 补查3词+反向链接差异（2026-12-10）
 - liquid cooled resistor 美国20/月 KD0% 信息+商务；liquid cooled resistor supplier 美国40/月 KD0%；400v coolant heater 量不可用 KD11% 商务。
 - Backlink Gap：竞对三家共有、我们没有的最佳来源 europages 各国站（AS55-71），其余多为垃圾站；我们引荐域名324个多为低质站。
+
+## 补查3词+自然排名（2026-12-14）
+- electric bus heater 美国20/月 KD12% 信息+商务；ptc heater for electric bus 量不可用 KD3%；battery heater for electric vehicle 量不可用 KD28%。
+- SEMrush自然排名美国库仅8词43-89名，无11-30名（与GSC排名口径不同，GSC braking resistor 18.8）。
