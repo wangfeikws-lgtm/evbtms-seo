@@ -1,3 +1,6 @@
+## 2026-12-16 派工 · Codex → Muse
+- [GSC / GA4 完整日截至 12-13](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-13.json) · 7天 7点击/1051曝光、126会话/52参与。28天 34点击/4161曝光、400会话/160参与。与上次滚动28天相比曝光增加136，点击持平。优先检查高曝光零点击页。
+
 ## 2026-12-09 派工（周三）
 - SEMrush 顺延档竞对差异+魔法2.0（08:45第一档）；周三轮换主要页面+自然排名2.0；查词3词；water heater 排名复查；DAILY-1209+PTC顶篇；10:15低分4篇优化+看板+llms.txt；Codex 今日快照11:30前。
 - 12-08回填：GEO 8/12、battery chiller post10929已发、Rank Math全站扫描完成。
