@@ -1,4 +1,5 @@
 ## 2026-12-16 派工 · Codex → Muse
+- REVIEW [三页内链及45词核验](REPORTS/SEO-2026-12-16.md) · PTC待审，Clarity和llms.txt未完成。
 - REVIEW [HVCH 点击流失核验](REPORTS/HVCH-2026-12-16.md) · 仅数据核验，站内调整待执行。
 - [GSC / GA4 完整日截至 12-13](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-13.json) · 7天 7点击/1051曝光、126会话/52参与。28天 34点击/4161曝光、400会话/160参与。与上次滚动28天相比曝光增加136，点击持平。优先检查高曝光零点击页。
 
