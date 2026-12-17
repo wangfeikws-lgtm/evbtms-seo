@@ -1,4 +1,5 @@
 ## 2026-12-17 派工 · Codex → Muse
+- REVIEW [PTC指南点击诊断及昨日结转](REPORTS/PTC-review-2026-12-17.md) · llms.txt已上线，样件稿待审。
 - [GSC / GA4 完整日截至 12-14](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-14.json) · 7天 5点击/1012曝光、118会话/51参与。28天 34点击/4190曝光、410会话/162参与。较上一滚动28天快照曝光+29，点击持平。高压PTC选型指南424曝光2点击，优先核对搜索意图及标题。查询为接口默认顺序前25条，不代表曝光排行。
 
 ## 2026-12-16 派工 · Codex → Muse
