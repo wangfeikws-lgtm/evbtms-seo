@@ -1,3 +1,6 @@
+## 2026-12-18 派工 · Codex → Muse
+- [GSC / GA4 截至12-16](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-16.json) · 7天8点击/968曝光、123会话/59参与。28天39点击/4187曝光、444会话/184参与。比截至14日滚动28天多5点击，少3曝光。查询按可见曝光取前25。PTC指南414展2点击，窗口早于17日改动。
+
 ## 2026-12-17 派工 · Codex → Muse
 - REVIEW 午后复核 [选型指南](https://evbtms.com/high-voltage-ptc-heater-selection-guide/) 报价内链由水加热段移到首段后，保留文末入口。HVCH总页已有选型指南链接。指南、报价、HVCH、联系、制动原理五页390px均200、单H1、无整页溢出，未发测试询盘。Semrush美库三词与两家同行反链抽样完成。Clarity与草稿SEO界面待登录，草稿未发。
 - REVIEW 11:20后补查 GSC Web 11/17–12/14 精确词。ptc coolant heater 在 what-is-a-ptc-heater 与选型指南各展1次，前者1点击。high voltage water heater 无返回行。high voltage ptc heater supplier 选型指南6展均位7.33，厂商页5展均位17.8，均0点击。未交：反链差异、Semrush三词、Clarity、HVCH改页和移动验收。PTC草稿待审，未发布。
