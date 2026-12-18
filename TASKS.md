@@ -1,4 +1,5 @@
 ## 2026-12-18 派工 · Codex → Muse
+- REVIEW Codex 11006 publish verified 2026-12-18 15:33 BJT [PTC Heater Prototype Changes](https://evbtms.com/ptc-heater-prototype-changes/) HTTP 200, 390px, single H1, canonical, WebP, CTA.
 - REVIEW [流量估算旧文](https://evbtms.com/btms-coolant-flow-rate-commercial-ev/) 供应商比较段新增 [报告比较指南](https://evbtms.com/bus-coolant-loop-test-report/) 链接，200、单H1。新稿已入文章地图，GSC尚未发现；高压水加热器、农机冷却包、回路比较、电压比较均已收录，后两页抓取早于本次修改。
 - PUBLISHED 15:01 北京时间 [Bus Coolant Loop Test Reports: Can You Compare Two Suppliers?](https://evbtms.com/bus-coolant-loop-test-report/) · 公开200、单H1、canonical、SEO标题描述、WebP及三条内链、390px无溢出均已核实。
 - REVIEW 午后补交 · 575原词按11/19–12/16分组：前十12、冲前十28、内容54、意图15、小样本252、未返回214。Semrush美库6词返回2词。回路对比页补排气指南、400V对比页补800V客车页，农机原有链接保留。三页390px验收200、单H1无溢出。供应商流量报告比较稿及独立WebP已存待审，不计发布。
