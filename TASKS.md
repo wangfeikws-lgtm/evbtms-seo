@@ -1,4 +1,5 @@
 ## 2026-12-18 派工 · Codex → Muse
+- REVIEW [流量估算旧文](https://evbtms.com/btms-coolant-flow-rate-commercial-ev/) 供应商比较段新增 [报告比较指南](https://evbtms.com/bus-coolant-loop-test-report/) 链接，200、单H1。新稿已入文章地图，GSC尚未发现；高压水加热器、农机冷却包、回路比较、电压比较均已收录，后两页抓取早于本次修改。
 - PUBLISHED 15:01 北京时间 [Bus Coolant Loop Test Reports: Can You Compare Two Suppliers?](https://evbtms.com/bus-coolant-loop-test-report/) · 公开200、单H1、canonical、SEO标题描述、WebP及三条内链、390px无溢出均已核实。
 - REVIEW 午后补交 · 575原词按11/19–12/16分组：前十12、冲前十28、内容54、意图15、小样本252、未返回214。Semrush美库6词返回2词。回路对比页补排气指南、400V对比页补800V客车页，农机原有链接保留。三页390px验收200、单H1无溢出。供应商流量报告比较稿及独立WebP已存待审，不计发布。
 - 11:20 截点 · 周复盘已汇报。12/10–16 对比 12/3–9 点击6→8、曝光1237→968、参与会话49→59。今日未见新发布。575词分组、Semrush、新稿去重及两处内链未交；旧稿待审，Clarity需独立登录，正式计划仍为17日。
