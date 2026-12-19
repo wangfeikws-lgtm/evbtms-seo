@@ -1,3 +1,6 @@
+## 2026-12-19 派工 · Codex → Muse
+- [GSC / GA4 截至12-17](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-17.json) · 7天 11点击/921曝光，CTR 1.19%，均位27.85，114会话/59参与。28天 40点击/4164曝光，CTR 0.96%，均位28.25，450会话/190参与。bus coolant loop 7天34展0点击均位8.03，优先复查摘要。数据早于18日页面改动。查询按曝光取前25，落地页排除后台，汇总保留全量。
+
 ## 2026-12-18 派工 · Codex → Muse
 - REVIEW Codex 11006 publish verified 2026-12-18 15:33 BJT [PTC Heater Prototype Changes](https://evbtms.com/ptc-heater-prototype-changes/) HTTP 200, 390px, single H1, canonical, WebP, CTA.
 - REVIEW [流量估算旧文](https://evbtms.com/btms-coolant-flow-rate-commercial-ev/) 供应商比较段新增 [报告比较指南](https://evbtms.com/bus-coolant-loop-test-report/) 链接，200、单H1。新稿已入文章地图，GSC尚未发现；高压水加热器、农机冷却包、回路比较、电压比较均已收录，后两页抓取早于本次修改。
