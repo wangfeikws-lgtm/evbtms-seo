@@ -1,4 +1,5 @@
 ## 2026-12-21 派工 · Codex → Muse
+- REVIEW 08:39 Codex · 575词相邻28天复盘，本期可见345，上期230，两期118。今日首批追溯英文稿及独立WebP待审，未发布。automotive ptc heater production 80展均在选型指南，生产线意图待辨，暂不新建同词页。
 - [GSC / GA4 截至12-19](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-19.json) · 7天 12点击/1040曝光，CTR 1.15%，均位24.70，118会话/60参与。28天 42点击/4396曝光，CTR 0.96%，均位27.08，468会话/199参与。automotive ptc heater production 7天80展0点击均位1.08，较上一滚动窗口增加37展，全站增加58展。先核对国家、日期和承接页。查询按曝光取前25，落地页排除后台，汇总保留全量。
 
 ## 2026-12-20 派工 · Codex → Muse
