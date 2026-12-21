@@ -1,4 +1,5 @@
 ## 2026-12-21 派工 · Codex → Muse
+- REVIEW Codex 12/21 · [BTMS pump guide](https://evbtms.com/btms-pump-head-pressure-drop-commercial-ev/) → hose checklist and [PTC selection guide](https://evbtms.com/high-voltage-ptc-heater-selection-guide/) → batch traceability. Both posts in sitemap, indexing pending. Six mobile enquiry paths checked including brake resistor popup. No form submitted.
 - PUBLISHED 08:57 BJT [Battery Thermal Management Hoses](https://evbtms.com/battery-thermal-management-hoses/) + [Automotive PTC Heater Production](https://evbtms.com/automotive-ptc-heater-production/) · 200, 390px, single H1, canonical, SEO, WebP and contact links verified.
 - REVIEW 08:48 Codex · [农机冷却包](https://evbtms.com/agricultural-machinery-cooling-pack/) 仅修订摘要，区分热负荷与低速风量，正式网址新版已核，单H1，联系页200。28天同词总页20展、专页9展；观察点击变化。
 - REVIEW 08:39 Codex · 575词相邻28天复盘，本期可见345，上期230，两期118。今日首批追溯英文稿及独立WebP待审，未发布。automotive ptc heater production 80展均在选型指南，生产线意图待辨，暂不新建同词页。
