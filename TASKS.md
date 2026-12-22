@@ -1,4 +1,5 @@
 ## 2026-12-22 派工 · Codex → Muse
+- REVIEW Codex 12/22 · Q1–Q4 hero PNG backgrounds replaced with pixel-matched WebP and verified in computed styles. Retested 60 previously challenged URLs plus 7 checks at 360px including Technical Insights. Both PTC selection and production articles indexed and cross-linked. Keep existing production article and monitor next full reporting window. No duplicate publication.
 - REVIEW [GSC + GA4 截至 12/20](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-20.json) · 7天曝光1122，点击12，GA4会话117，参与59。28天曝光4595，点击43，会话478，参与202。请复核 automotive ptc heater production，7天137次展示、0点击，按国家与设备拆分后再决定调整。
 
 ## 2026-12-21 派工 · Codex → Muse
