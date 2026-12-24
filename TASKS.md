@@ -616,3 +616,4 @@
 - SITE-OPT-390｜DONE（2026-11-02 390px 全页验收通过：0 超宽元素，0 坏图，正文 16px；报告 REPORTS/site-opt-390-acceptance-2026-11-02.md；10-28 VERIFIED 行“全页手机验收仍未做”余项就此关闭）。
 - GSC-CHECK｜DONE（2026-10-29 定论：-66% 无法复现、无持续下滑、GSC/索引侧不用改；真问题＝0 点击、排名 45 位之后；定论报告 2026-10-30 随派工单补推入仓；原 10-28 DOING 初查行 superseded）。
 - 2026-12-24 EVLINK image follow-up IN PROGRESS: 14 public pages checked, 98 image references updated, 28 WebP assets verified. Public HTML still shows 84 placeholder references. Confirm all rendered images before acceptance.
+- 2026-12-24 REVIEW | Published and verified HTTP 200, one H1, canonical, descriptions and distinct WebP images | https://evbtms.com/plant-machinery-cooling-pack-excavator/ | https://evbtms.com/braking-resistor-quotation-mining-truck/ | https://evbtms.com/electric-tractor-thermal-management-pto-mowing/
