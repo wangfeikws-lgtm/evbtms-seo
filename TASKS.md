@@ -615,3 +615,4 @@
 - KW-249｜DONE（33 优先词承接页全部逐个核验：8 页全部存在且内容匹配，无需换页；仅 high voltage coolant heater 在 10-28 快照中有点击 16 次；清单 REPORTS/KW-249-priority-33-verification-2026-11-02.md）。
 - SITE-OPT-390｜DONE（2026-11-02 390px 全页验收通过：0 超宽元素，0 坏图，正文 16px；报告 REPORTS/site-opt-390-acceptance-2026-11-02.md；10-28 VERIFIED 行“全页手机验收仍未做”余项就此关闭）。
 - GSC-CHECK｜DONE（2026-10-29 定论：-66% 无法复现、无持续下滑、GSC/索引侧不用改；真问题＝0 点击、排名 45 位之后；定论报告 2026-10-30 随派工单补推入仓；原 10-28 DOING 初查行 superseded）。
+- 2026-12-24 EVLINK image follow-up IN PROGRESS: 14 public pages checked, 98 image references updated, 28 WebP assets verified. Public HTML still shows 84 placeholder references. Confirm all rendered images before acceptance.
