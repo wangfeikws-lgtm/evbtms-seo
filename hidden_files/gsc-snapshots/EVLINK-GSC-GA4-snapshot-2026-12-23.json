@@ -1,0 +1,1502 @@
+[
+  {
+    "days": 7,
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "gsc": {
+      "clicks": 11,
+      "impressions": 2182,
+      "ctr": 0.005041246562786435,
+      "position": 15.53666361136572
+    },
+    "gscPages": [
+      {
+        "keys": [
+          "https://evbtms.com/products/high-voltage-coolant-heater/"
+        ],
+        "clicks": 2,
+        "impressions": 152,
+        "ctr": 0.013157894736842105,
+        "position": 32.973684210526315
+      },
+      {
+        "keys": [
+          "https://evbtms.com/automotive-ptc-heater-production/"
+        ],
+        "clicks": 1,
+        "impressions": 104,
+        "ctr": 0.009615384615384616,
+        "position": 6.413461538461538
+      },
+      {
+        "keys": [
+          "https://evbtms.com/btms-refrigerant-circuit-vs-coolant-loop/"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 5.777777777777778
+      },
+      {
+        "keys": [
+          "https://evbtms.com/electric-bus-heater-winter-routes/"
+        ],
+        "clicks": 1,
+        "impressions": 36,
+        "ctr": 0.027777777777777776,
+        "position": 12.527777777777779
+      },
+      {
+        "keys": [
+          "https://evbtms.com/high-voltage-coolant-heater-manufacturers/"
+        ],
+        "clicks": 1,
+        "impressions": 170,
+        "ctr": 0.0058823529411764705,
+        "position": 16.041176470588233
+      },
+      {
+        "keys": [
+          "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+        ],
+        "clicks": 1,
+        "impressions": 107,
+        "ctr": 0.009345794392523364,
+        "position": 11.149532710280374
+      },
+      {
+        "keys": [
+          "https://evbtms.com/news/"
+        ],
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 28.238095238095237
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/"
+        ],
+        "clicks": 1,
+        "impressions": 32,
+        "ctr": 0.03125,
+        "position": 27.46875
+      },
+      {
+        "keys": [
+          "https://evbtms.com/system-design-integration/"
+        ],
+        "clicks": 1,
+        "impressions": 41,
+        "ctr": 0.024390243902439025,
+        "position": 24.26829268292683
+      },
+      {
+        "keys": [
+          "https://evbtms.com/technical-insights/"
+        ],
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 44.916666666666664
+      },
+      {
+        "keys": [
+          "https://evbtms.com/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 3.125
+      },
+      {
+        "keys": [
+          "https://evbtms.com/400v-800v-high-voltage-coolant-heater/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 12.428571428571429
+      },
+      {
+        "keys": [
+          "https://evbtms.com/about-us/"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 5.777777777777778
+      },
+      {
+        "keys": [
+          "https://evbtms.com/agricultural-machinery-cooling-pack/"
+        ],
+        "clicks": 0,
+        "impressions": 66,
+        "ctr": 0,
+        "position": 18.53030303030303
+      },
+      {
+        "keys": [
+          "https://evbtms.com/agricultural-machinery/"
+        ],
+        "clicks": 0,
+        "impressions": 57,
+        "ctr": 0,
+        "position": 16.929824561403507
+      },
+      {
+        "keys": [
+          "https://evbtms.com/applications/"
+        ],
+        "clicks": 0,
+        "impressions": 31,
+        "ctr": 0,
+        "position": 58.806451612903224
+      },
+      {
+        "keys": [
+          "https://evbtms.com/battery-chiller-commercial-ev/"
+        ],
+        "clicks": 0,
+        "impressions": 108,
+        "ctr": 0,
+        "position": 12.25925925925926
+      },
+      {
+        "keys": [
+          "https://evbtms.com/battery-cold-plate-btms-interface/"
+        ],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "keys": [
+          "https://evbtms.com/battery-liquid-cooling-vs-air-cooling/"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
+          "https://evbtms.com/battery-preconditioning-fast-charging-oem/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 64
+      },
+      {
+        "keys": [
+          "https://evbtms.com/battery-thermal-management-hoses/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 18
+      },
+      {
+        "keys": [
+          "https://evbtms.com/brake-chopper-fault-diagnosis/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 8.571428571428571
+      },
+      {
+        "keys": [
+          "https://evbtms.com/braking-resistor-resistance-calculation/"
+        ],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 5.64
+      },
+      {
+        "keys": [
+          "https://evbtms.com/braking-resistor-sizing-mistakes/"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://evbtms.com/braking-resistor-types-and-installation-guide/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      }
+    ],
+    "gscQueries": [
+      {
+        "keys": [
+          "automotive ptc heater production"
+        ],
+        "clicks": 1,
+        "impressions": 374,
+        "ctr": 0.00267379679144385,
+        "position": 4.382352941176471
+      },
+      {
+        "keys": [
+          "plant machinery cooling pack"
+        ],
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 15.55
+      },
+      {
+        "keys": [
+          "automotive electric coolant valve market"
+        ],
+        "clicks": 0,
+        "impressions": 33,
+        "ctr": 0,
+        "position": 55.878787878787875
+      },
+      {
+        "keys": [
+          "automotive high voltage coolant heaters market"
+        ],
+        "clicks": 0,
+        "impressions": 27,
+        "ctr": 0,
+        "position": 42.925925925925924
+      },
+      {
+        "keys": [
+          "high voltage electric heater market"
+        ],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 43.04
+      },
+      {
+        "keys": [
+          "agricultural machinery cooling pack"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "high voltage heater supplier"
+        ],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 18.41176470588235
+      },
+      {
+        "keys": [
+          "battery thermal management hoses"
+        ],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 65.4
+      },
+      {
+        "keys": [
+          "high voltage ptc heater"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 24.642857142857142
+      },
+      {
+        "keys": [
+          "electric coolant heater"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 13.923076923076923
+      },
+      {
+        "keys": [
+          "liquid cooled hv charging harness"
+        ],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 89.38461538461539
+      },
+      {
+        "keys": [
+          "hv aptc heater assembly manufacturer"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 44.54545454545455
+      },
+      {
+        "keys": [
+          "agricultural machinery thermal solutions"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 4.181818181818182
+      },
+      {
+        "keys": [
+          "battery chiller"
+        ],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 17
+      },
+      {
+        "keys": [
+          "integrated thermal systems"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 23.4
+      },
+      {
+        "keys": [
+          "electric vehicle coolant heater"
+        ],
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 31.4
+      },
+      {
+        "keys": [
+          "electric cold chain"
+        ],
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 93.11111111111111
+      },
+      {
+        "keys": [
+          "ptc heater for ev market"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 33.125
+      },
+      {
+        "keys": [
+          "hv coolant heater supplier"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.857142857142857
+      },
+      {
+        "keys": [
+          "agricultural machinery heating cooling"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "power management for farm machinery"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 65.71428571428571
+      },
+      {
+        "keys": [
+          "braking resistor"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 58.666666666666664
+      },
+      {
+        "keys": [
+          "braking control resistor"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 58.166666666666664
+      },
+      {
+        "keys": [
+          "high voltage heater factory"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 36.833333333333336
+      },
+      {
+        "keys": [
+          "high voltage heater"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 32.5
+      }
+    ],
+    "ga4": {
+      "metricValues": [
+        {
+          "value": "126"
+        },
+        {
+          "value": "60"
+        },
+        {
+          "value": "81"
+        }
+      ]
+    },
+    "ga4LandingPages": [
+      {
+        "dimensionValues": [
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "31"
+          },
+          {
+            "value": "21"
+          },
+          {
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/h-series-high-voltage-coolant-heater"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "14"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/brake-chopper-fault-diagnosis"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "(not set)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/how-braking-resistors-work-electric-vehicles"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/high-voltage-coolant-heater"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "2"
+          },
+          {
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/btms-refrigerant-circuit-vs-coolant-loop"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/high-voltage-coolant-heater-manufacturers"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/battery-thermal-management-system"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/battery-thermal-management-system/3kw"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/braking-resistor"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "3"
+          },
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/high-voltage-coolant-heater/high-voltage"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/duty-cycle-braking-resistor-sizing"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/electric-mining-truck"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "days": 28,
+    "start": "2026-11-26",
+    "end": "2026-12-23",
+    "gsc": {
+      "clicks": 39,
+      "impressions": 5317,
+      "ctr": 0.007334963325183374,
+      "position": 21.98420161745345
+    },
+    "gscPages": [
+      {
+        "keys": [
+          "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+        ],
+        "clicks": 4,
+        "impressions": 295,
+        "ctr": 0.013559322033898305,
+        "position": 21.003389830508475
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/"
+        ],
+        "clicks": 4,
+        "impressions": 116,
+        "ctr": 0.034482758620689655,
+        "position": 37.3448275862069
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/braking-resistor/"
+        ],
+        "clicks": 3,
+        "impressions": 86,
+        "ctr": 0.03488372093023256,
+        "position": 28.790697674418606
+      },
+      {
+        "keys": [
+          "https://evbtms.com/custom-high-voltage-ptc-heater/"
+        ],
+        "clicks": 2,
+        "impressions": 10,
+        "ctr": 0.2,
+        "position": 25
+      },
+      {
+        "keys": [
+          "https://evbtms.com/high-voltage-ptc-heater-selection-guide/"
+        ],
+        "clicks": 2,
+        "impressions": 706,
+        "ctr": 0.0028328611898017,
+        "position": 8.154390934844193
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/5kw/"
+        ],
+        "clicks": 2,
+        "impressions": 35,
+        "ctr": 0.05714285714285714,
+        "position": 5.0285714285714285
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/high-voltage-coolant-heater/"
+        ],
+        "clicks": 2,
+        "impressions": 339,
+        "ctr": 0.0058997050147492625,
+        "position": 39.05309734513274
+      },
+      {
+        "keys": [
+          "https://evbtms.com/"
+        ],
+        "clicks": 1,
+        "impressions": 29,
+        "ctr": 0.034482758620689655,
+        "position": 24.586206896551722
+      },
+      {
+        "keys": [
+          "https://evbtms.com/about-us/"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 16.1
+      },
+      {
+        "keys": [
+          "https://evbtms.com/automotive-ptc-heater-production/"
+        ],
+        "clicks": 1,
+        "impressions": 104,
+        "ctr": 0.009615384615384616,
+        "position": 6.413461538461538
+      },
+      {
+        "keys": [
+          "https://evbtms.com/braking-resistor-types-and-installation-guide/"
+        ],
+        "clicks": 1,
+        "impressions": 9,
+        "ctr": 0.1111111111111111,
+        "position": 40
+      },
+      {
+        "keys": [
+          "https://evbtms.com/btms-refrigerant-circuit-vs-coolant-loop/"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 6.7
+      },
+      {
+        "keys": [
+          "https://evbtms.com/btms-sizing-3kw-5kw-12kw/"
+        ],
+        "clicks": 1,
+        "impressions": 19,
+        "ctr": 0.05263157894736842,
+        "position": 9.473684210526315
+      },
+      {
+        "keys": [
+          "https://evbtms.com/electric-bus-heater-winter-routes/"
+        ],
+        "clicks": 1,
+        "impressions": 51,
+        "ctr": 0.0196078431372549,
+        "position": 12.313725490196079
+      },
+      {
+        "keys": [
+          "https://evbtms.com/electric-mining-truck/"
+        ],
+        "clicks": 1,
+        "impressions": 51,
+        "ctr": 0.0196078431372549,
+        "position": 18.333333333333332
+      },
+      {
+        "keys": [
+          "https://evbtms.com/high-voltage-coolant-heater-manufacturers/"
+        ],
+        "clicks": 1,
+        "impressions": 346,
+        "ctr": 0.002890173410404624,
+        "position": 15.465317919075144
+      },
+      {
+        "keys": [
+          "https://evbtms.com/how-high-voltage-coolant-heater-works/"
+        ],
+        "clicks": 1,
+        "impressions": 110,
+        "ctr": 0.00909090909090909,
+        "position": 5.5636363636363635
+      },
+      {
+        "keys": [
+          "https://evbtms.com/integrated-vs-split-chopper-brake-architectures/"
+        ],
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 10.5
+      },
+      {
+        "keys": [
+          "https://evbtms.com/multiple-hvch-power-budget-control/"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://evbtms.com/news/"
+        ],
+        "clicks": 1,
+        "impressions": 31,
+        "ctr": 0.03225806451612903,
+        "position": 31.35483870967742
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/"
+        ],
+        "clicks": 1,
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 41.675
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/800v-ptc-coolant-heater-electric-bus/"
+        ],
+        "clicks": 1,
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 16.565217391304348
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/12kw/"
+        ],
+        "clicks": 1,
+        "impressions": 20,
+        "ctr": 0.05,
+        "position": 17.55
+      },
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/3kw/"
+        ],
+        "clicks": 1,
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "position": 4.714285714285714
+      },
+      {
+        "keys": [
+          "https://evbtms.com/ptc-heater-automotive/"
+        ],
+        "clicks": 1,
+        "impressions": 45,
+        "ctr": 0.022222222222222223,
+        "position": 22.6
+      }
+    ],
+    "gscQueries": [
+      {
+        "keys": [
+          "automotive ptc heater production"
+        ],
+        "clicks": 1,
+        "impressions": 374,
+        "ctr": 0.00267379679144385,
+        "position": 4.382352941176471
+      },
+      {
+        "keys": [
+          "automotive high voltage coolant heaters market"
+        ],
+        "clicks": 0,
+        "impressions": 84,
+        "ctr": 0,
+        "position": 41.773809523809526
+      },
+      {
+        "keys": [
+          "automotive electric coolant valve market"
+        ],
+        "clicks": 0,
+        "impressions": 51,
+        "ctr": 0,
+        "position": 57.1764705882353
+      },
+      {
+        "keys": [
+          "integrated thermal systems"
+        ],
+        "clicks": 0,
+        "impressions": 43,
+        "ctr": 0,
+        "position": 22.86046511627907
+      },
+      {
+        "keys": [
+          "high voltage electric heater market"
+        ],
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 44.5609756097561
+      },
+      {
+        "keys": [
+          "plant machinery cooling pack"
+        ],
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 15.55
+      },
+      {
+        "keys": [
+          "agricultural machinery cooling pack"
+        ],
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 9.297297297297296
+      },
+      {
+        "keys": [
+          "battery thermal management hoses"
+        ],
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 60.37837837837838
+      },
+      {
+        "keys": [
+          "and df(x) services for thermal management products"
+        ],
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 85.71428571428571
+      },
+      {
+        "keys": [
+          "bus coolant loop"
+        ],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 8.029411764705882
+      },
+      {
+        "keys": [
+          "high voltage ptc heater"
+        ],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 17.8
+      },
+      {
+        "keys": [
+          "braking control resistor"
+        ],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 65.46666666666667
+      },
+      {
+        "keys": [
+          "high voltage heater supplier"
+        ],
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 18.535714285714285
+      },
+      {
+        "keys": [
+          "high voltage heater"
+        ],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 14.24
+      },
+      {
+        "keys": [
+          "braking resistors"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 21.041666666666668
+      },
+      {
+        "keys": [
+          "ptc heater for ev market"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 35.833333333333336
+      },
+      {
+        "keys": [
+          "liquid-cooled resistors"
+        ],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 42.083333333333336
+      },
+      {
+        "keys": [
+          "farm machinery thermal management"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 6.217391304347826
+      },
+      {
+        "keys": [
+          "agricultural machinery thermal management"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 5.739130434782608
+      },
+      {
+        "keys": [
+          "mining truck thermal management"
+        ],
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 18.5
+      },
+      {
+        "keys": [
+          "high voltage coolant heater supplier"
+        ],
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 10.35
+      },
+      {
+        "keys": [
+          "thermal management prototype to production"
+        ],
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 20.65
+      },
+      {
+        "keys": [
+          "excavator thermal solutions"
+        ],
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 10.6
+      },
+      {
+        "keys": [
+          "hv coolant heater supplier"
+        ],
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 8.526315789473685
+      },
+      {
+        "keys": [
+          "liquid cooled hv charging harness"
+        ],
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 90.73684210526316
+      }
+    ],
+    "ga4": {
+      "metricValues": [
+        {
+          "value": "502"
+        },
+        {
+          "value": "217"
+        },
+        {
+          "value": "298"
+        }
+      ]
+    },
+    "ga4LandingPages": [
+      {
+        "dimensionValues": [
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "121"
+          },
+          {
+            "value": "72"
+          },
+          {
+            "value": "53"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "(not set)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "43"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "19"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/how-braking-resistors-work-electric-vehicles"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "19"
+          },
+          {
+            "value": "6"
+          },
+          {
+            "value": "19"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/battery-thermal-management-system/3kw"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "17"
+          },
+          {
+            "value": "8"
+          },
+          {
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/high-voltage-coolant-heater"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "16"
+          },
+          {
+            "value": "8"
+          },
+          {
+            "value": "13"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/h-series-high-voltage-coolant-heater"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "15"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/braking-resistor"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "14"
+          },
+          {
+            "value": "7"
+          },
+          {
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/three-in-one-controller"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "14"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "13"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/battery-thermal-management-system"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "13"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "13"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "11"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "11"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/brake-chopper-fault-diagnosis"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
+          },
+          {
+            "value": "0"
+          },
+          {
+            "value": "9"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/btms-refrigerant-circuit-vs-coolant-loop"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/electric-mining-truck"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/high-voltage-coolant-heater-manufacturers"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "3"
+          },
+          {
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/products/battery-thermal-management-system/12kw"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "2"
+          },
+          {
+            "value": "5"
+          }
+        ]
+      }
+    ]
+  }
+]
