@@ -1,0 +1,200 @@
+[
+  {
+    "days": 7,
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "gsc": {
+      "clicks": 10,
+      "impressions": 1471,
+      "ctr": 0.006798096532970768,
+      "position": 19.79945615227736
+    },
+    "gscPages": [
+      {
+        "keys": [
+          "https://evbtms.com/automotive-ptc-heater-production/"
+        ],
+        "clicks": 1,
+        "impressions": 90
+      },
+      {
+        "keys": [
+          "https://evbtms.com/btms-coolant-loop-air-removal/"
+        ],
+        "clicks": 1,
+        "impressions": 9
+      },
+      {
+        "keys": [
+          "https://evbtms.com/electric-bus-heater-winter-routes/"
+        ],
+        "clicks": 1,
+        "impressions": 13
+      }
+    ],
+    "gscQueries": [
+      {
+        "keys": [
+          "automotive ptc heater production"
+        ],
+        "clicks": 1,
+        "impressions": 100
+      },
+      {
+        "keys": [
+          "construction equipment thermal solutions"
+        ],
+        "clicks": 0,
+        "impressions": 20
+      },
+      {
+        "keys": [
+          "farm machinery cooling pack"
+        ],
+        "clicks": 0,
+        "impressions": 20
+      }
+    ],
+    "ga4": {
+      "metricValues": [
+        {
+          "value": "141"
+        },
+        {
+          "value": "62"
+        }
+      ]
+    },
+    "ga4LandingPages": [
+      {
+        "dimensionValues": [
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "29"
+          },
+          {
+            "value": "22"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/brake-chopper-fault-diagnosis"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "days": 28,
+    "start": "2026-12-01",
+    "end": "2026-12-28",
+    "gsc": {
+      "clicks": 33,
+      "impressions": 5324,
+      "ctr": 0.006198347107438017,
+      "position": 21.751502629601802
+    },
+    "gscPages": [
+      {
+        "keys": [
+          "https://evbtms.com/products/battery-thermal-management-system/"
+        ],
+        "clicks": 4,
+        "impressions": 123
+      },
+      {
+        "keys": [
+          "https://evbtms.com/high-voltage-coolant-heater-manufacturers/"
+        ],
+        "clicks": 2,
+        "impressions": 366
+      },
+      {
+        "keys": [
+          "https://evbtms.com/how-braking-resistors-work-electric-vehicles/"
+        ],
+        "clicks": 2,
+        "impressions": 275
+      }
+    ],
+    "gscQueries": [
+      {
+        "keys": [
+          "automotive ptc heater production"
+        ],
+        "clicks": 1,
+        "impressions": 379
+      },
+      {
+        "keys": [
+          "automotive high voltage coolant heaters market"
+        ],
+        "clicks": 0,
+        "impressions": 89
+      },
+      {
+        "keys": [
+          "automotive electric coolant valve market"
+        ],
+        "clicks": 0,
+        "impressions": 59
+      }
+    ],
+    "ga4": {
+      "metricValues": [
+        {
+          "value": "513"
+        },
+        {
+          "value": "223"
+        }
+      ]
+    },
+    "ga4LandingPages": [
+      {
+        "dimensionValues": [
+          {
+            "value": "/"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "125"
+          },
+          {
+            "value": "82"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "/h-series-high-voltage-coolant-heater"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "19"
+          },
+          {
+            "value": "5"
+          }
+        ]
+      }
+    ]
+  }
+]
