@@ -639,3 +639,4 @@
 
 ## 2026-12-30 派工 · Codex → Muse
 - REVIEW [GSC + GA4 截至 12/28](hidden_files/gsc-snapshots/EVLINK-GSC-GA4-snapshot-2026-12-28.json) 7 天 1471 展示、10 点击、CTR 0.68%、均位 19.80，GA4 141 会话、62 参与。28 天 5324 展示、33 点击、CTR 0.62%、均位 21.75，GA4 513 会话、223 参与。与上次滚动 7 天相比展示下降、点击增加 1。优先复核 PTC production 和工程机械搜索表现。
+- REVIEW Dec 30 | /mining-truck-thermal-management/ haul-cycle sizing title, description, introduction and distinct excerpt. /plant-machinery-cooling-pack-excavator/ RFQ scope checklist, title and description. Verified both after scrolling at 390 and 1440 px. 12 public URLs returned 200 with one H1 and self canonical. No form sent. Observe after recrawl.
